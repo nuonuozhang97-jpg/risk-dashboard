@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T23:28:10.045573+00:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T12:43:29.018155+00:00",
   "categories": {
     "earthquake": [
+      {
+        "magnitude": 5.1,
+        "place": "west Macquarie Island",
+        "time": "2026-12-04 11:07",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "South Sandwich Islands 区域",
+        "time": "2026-12-04 09:18",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.4,
+        "place": "121公里 南 Unalaska Alaska",
+        "time": "2026-12-04 03:23",
+        "depth_km": 17.5,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.8,
+        "place": "120公里 东北偏东 Hihifo 汤加",
+        "time": "2026-12-04 02:44",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
+        "tsunami": 0
+      },
       {
         "magnitude": 4.9,
         "place": "275公里 东南偏东 Attu Station Alaska",
@@ -42,70 +74,6 @@
         "depth_km": 10,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4",
         "tsunami": 0
-      },
-      {
-        "magnitude": 5.4,
-        "place": "21公里 东南偏东 Tosya 土耳其",
-        "time": "2026-12-03 12:01",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.3,
-        "place": "64公里 北西北 Ende 印度尼西亚",
-        "time": "2026-12-03 11:32",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.7,
-        "place": "262公里 WSW Adak Alaska",
-        "time": "2026-12-03 10:59",
-        "depth_km": 18.0,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
-        "tsunami": 1
-      },
-      {
-        "magnitude": 4.8,
-        "place": "147公里 WSW Puerto Madero 墨西哥",
-        "time": "2026-12-03 09:41",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.9,
-        "place": "Mariana Islands 区域",
-        "time": "2026-12-03 08:54",
-        "depth_km": 63.3,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.6,
-        "place": "southeast Easter Island",
-        "time": "2026-12-03 02:57",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.9,
-        "place": "48公里 NNE Eimeo 澳大利亚",
-        "time": "2026-12-03 02:21",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.5,
-        "place": "south the Kermadec Islands",
-        "time": "2026-12-02 23:47",
-        "depth_km": 105.9,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v",
-        "tsunami": 0
       }
     ],
     "gdacs": [
@@ -116,8 +84,8 @@
         "pubDate": "2026-12-02 07:31"
       },
       {
-        "title": "绿色（低） 警报 for 热带气旋 SIX-26. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
-        "description": "From 03/12/2026 to 03/12/2026, a Tropical Storm (maximum wind speed of 74 km/h) SIX-26 was active in SEPacific. The cyclone affects these countries: Solomon Islands (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+        "title": "绿色（低） 警报 for 热带气旋 XAVIER-26. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
+        "description": "From 03/12/2026 to 04/12/2026, a Tropical Storm (maximum wind speed of 83 km/h) XAVIER-26 was active in SEPacific. The cyclone affects these countries: Solomon Islands (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
         "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
         "pubDate": "2026-12-03 15:06"
       },
@@ -126,6 +94,12 @@
         "description": "On 12/3/2026 10:59:48 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:17.966km.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580729",
         "pubDate": "2026-12-03 11:08"
+      },
+      {
+        "title": "绿色（低） 警报 for 热带气旋 BERTRAND-27. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
+        "description": "From 03/12/2026 to 04/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+        "pubDate": "2026-12-04 08:05"
       },
       {
         "title": "绿色（低） 地震 (震级5.6级, 深度:10公里) Southeast Of Easter Island 03/12/2026 02:57 , 未知.",
@@ -142,20 +116,44 @@
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
         "description": "On 02/12/2026, a forest fire started in Australia,  until 03/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034214",
-        "pubDate": "2026-12-03 16:02"
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034210",
+        "pubDate": "2026-12-03 12:02"
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
         "description": "On 02/12/2026, a forest fire started in Australia,  until 03/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034210",
-        "pubDate": "2026-12-03 12:02"
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034214",
+        "pubDate": "2026-12-03 16:02"
       },
       {
         "title": "绿色（低） 森林火灾 警报 Nigeria",
         "description": "On 02/12/2026, a forest fire started in Nigeria,  until 03/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
         "pubDate": "2026-12-03 20:01"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 02/12/2026, a forest fire started in Australia,  until 03/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034225",
+        "pubDate": "2026-12-04 04:03"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Nigeria",
+        "description": "On 02/12/2026, a forest fire started in Nigeria,  until 04/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034226",
+        "pubDate": "2026-12-04 04:04"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034229",
+        "pubDate": "2026-12-04 08:05"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Chad",
+        "description": "On 01/12/2026, a forest fire started in Chad,  until 02/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034205",
+        "pubDate": "2026-12-03 12:03"
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
@@ -168,36 +166,6 @@
         "description": "On 01/12/2026, a forest fire started in Australia,  until 02/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034198",
         "pubDate": "2026-12-02 16:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Chad",
-        "description": "On 01/12/2026, a forest fire started in Chad,  until 02/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034205",
-        "pubDate": "2026-12-03 12:03"
-      },
-      {
-        "title": "绿色（低） 地震 (震级6.8级, 深度:138.61公里) 墨西哥 30/11/2026 13:36 , 1.5 million MMI V.",
-        "description": "On 11/30/2026 1:36:01 PM, an earthquake occurred in Mexico potentially affecting 1.5 million in MMI V. The earthquake had Magnitude 6.8M, Depth:138.61km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128",
-        "pubDate": "2026-11-30 13:46"
-      },
-      {
-        "title": "绿色（低） 地震 (震级5.6级, 深度:10公里) Rat Islands, Aleutian Islands 30/11/2026 03:35 , 未知.",
-        "description": "On 11/30/2026 3:35:07 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:10km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580032",
-        "pubDate": "2026-11-30 03:44"
-      },
-      {
-        "title": "绿色（低） 地震 (震级6级, 深度:10公里) Rat Islands, Aleutian Islands 30/11/2026 03:12 , 未知.",
-        "description": "On 11/30/2026 3:12:50 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:10km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580031",
-        "pubDate": "2026-11-30 03:41"
-      },
-      {
-        "title": "绿色（低） 地震 (震级7.4级, 深度:10公里) 美国 30/11/2026 03:07 , Few people affected MMI IV.",
-        "description": "On 11/30/2026 3:07:41 AM, an earthquake occurred in United States potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 7.4M, Depth:10km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027",
-        "pubDate": "2026-11-30 03:18"
       }
     ],
     "typhoon": [],
@@ -210,64 +178,64 @@
       {
         "pair": "美元/人民币",
         "rate": 6.67,
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       },
       {
         "pair": "欧元/美元",
-        "rate": 1.0846,
-        "date": "2026-12-03"
+        "rate": 1.0823,
+        "date": "2026-12-04"
       },
       {
         "pair": "美元/日元",
-        "rate": 160.86,
-        "date": "2026-12-03"
+        "rate": 160.74,
+        "date": "2026-12-04"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.2343,
-        "date": "2026-12-03"
+        "rate": 7.2186,
+        "date": "2026-12-04"
       },
       {
         "pair": "英镑/美元",
-        "rate": 1.3021,
-        "date": "2026-12-03"
+        "rate": 1.297,
+        "date": "2026-12-04"
       }
     ],
     "bond_yields": [],
     "semiconductor_news": [
       {
         "source": "EET Asia",
-        "title": "UMC Earns CDP Double A Rating for Fifth Consecutive Year",
-        "link": "https://www.eetasia.com/umc-earns-cdp-double-a-rating-for-fifth-consecutive-year/",
-        "pubDate": "Wed, 02 Dec 2026 21:31:33 +0000"
+        "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
+        "link": "https://www.eetasia.com/ee-awards-asia-2026-celebrates-excellence-in-electronics-innovation/",
+        "pubDate": "Fri, 04 Dec 2026 05:30:43 +0000"
       },
       {
         "source": "EET Asia",
-        "title": "TrendForce Cuts 2027 Memory Revenue Forecasts as Chinese CSP Orders Weaken",
-        "link": "https://www.eetasia.com/trendforce-cuts-2027-memory-revenue-forecasts-as-chinese-csp-orders-weaken/",
-        "pubDate": "Wed, 02 Dec 2026 21:29:10 +0000"
+        "title": "Morse Micro Adds 802.11 Networks to Wi-Fi HaLow Design Partner Program",
+        "link": "https://www.eetasia.com/morse-micro-adds-802-11-networks-to-wi-fi-halow-design-partner-program/",
+        "pubDate": "Fri, 04 Dec 2026 02:01:32 +0000"
       },
       {
         "source": "EET Asia",
-        "title": "RECIF Doubles Production Capacity at Aussonne Cleanroom Site",
-        "link": "https://www.eetasia.com/recif-doubles-production-capacity-at-aussonne-cleanroom-site/",
-        "pubDate": "Wed, 02 Dec 2026 21:20:05 +0000"
+        "title": "Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform",
+        "link": "https://www.eetasia.com/ayar-labs-mediatek-tape-out-optical-engines-on-tsmcs-coupe-platform/",
+        "pubDate": "Fri, 04 Dec 2026 01:59:00 +0000"
       },
       {
         "source": "EET Asia",
-        "title": "Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership",
-        "link": "https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/",
-        "pubDate": "Wed, 02 Dec 2026 21:13:54 +0000"
+        "title": "Taiwan’s LOT Alliance Extends Patent Protection Through Global Network",
+        "link": "https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/",
+        "pubDate": "Fri, 04 Dec 2026 01:56:49 +0000"
       },
       {
         "source": "EET Asia",
-        "title": "Everspin Pushes for LPDDR Standard to Expand MRAM Adoption",
-        "link": "https://www.eetasia.com/everspin-pushes-for-lpddr-standard-to-expand-mram-adoption/",
-        "pubDate": "Wed, 02 Dec 2026 21:04:58 +0000"
+        "title": "SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026",
+        "link": "https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/",
+        "pubDate": "Fri, 04 Dec 2026 01:53:59 +0000"
       },
       {
         "source": "SemiWiki",
-        "title": "CTO Interview with Anirudh Kothur of Tuple Tech",
+        "title": "CTO Interview with Anirudh Kothur of Tuple Technologies",
         "link": "https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/",
         "pubDate": "Thu, 03 Dec 2026 18:00:29 +0000"
       },
@@ -304,39 +272,39 @@
     "competitor_news": [
       {
         "keyword": "德州仪器(TI)",
+        "title": "AI半导体仍在上涨，为何基金开始抛售设备股？ - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJMYzhiQWFPYkEtaUtJT2pRRmFUNjZDUGkyZTAyT1lIdlFkMlVmaXRlajJfNTRwSnZESFl5M3ZaUl9FbkJNVjRqbS1qNmFzLXRxVXgxd0EtaWUycDVxWXNUTl93QVNkdWhUUWRpeTZ2OHZ2T01pSDhWeTFqaUg1dEd1T3hrTmJoTEpGYzZRZEhfaVhwdHJaTng4TlJmNEU1MXBubnN3MA?oc=5",
+        "pubDate": "2026-07-14 07:00"
+      },
+      {
+        "keyword": "德州仪器(TI)",
         "title": "传TI就收购芯科科技进行谈判，交易估值约70亿美元 - 电子工程专辑EE Times China",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRkUxREJmWkVFMTF2ZUJpNTZ1SUtjUENUcXZiVWU3TEZEYlZ2VWhmbXBBaG5aaENnNjB6am5taDdhUlpfUjZMRjVEdjhNeEZ6Z3hENE5MMFltWEUx?oc=5",
         "pubDate": "2026-02-04 08:00"
       },
       {
         "keyword": "德州仪器(TI)",
-        "title": "Texas Instruments to Hike Capacity, Investment in China, VP Says - Yicai",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMXp3amYzaXNGaWNuNkdmZFFjdUw1QWpmQnpqd3BPWlBKWnl3eFF1S0pEcG5HVTluanJ5U2gyT1Z1eVd0UGxvdVJNbGVkcnFCeTdjTFNkb1dLUHdaTTdoWXhsNU5JSV9aM3B4cG9wQjh6cUd4T25pODhYOFBFU0F5cG9XZnBscnhmRG5BRUt1ZmFDTVZob2pqcmtDSQ?oc=5",
-        "pubDate": "2023-03-17 07:00"
-      },
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "Texas Instruments Hasn’t Axed Any China Staff, Will Continue to Invest in China, Unit Says - Yicai",
+        "title": "Texas Instruments Hasn’t Axed Any China Staff, Will Continue to Invest in China, Unit Says - Yicai Global",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3A3SEkxdGJnam0yaURjVkJEcnlNblo1OWpwZjQ4cWh6N3RwU05DYlllNVZ5NGVENTl5WklrcFlfX3k4Q2pFdkUzZFVHR0NnTE9nZy1jWTZiYVQ0cThvWDlpelM4cDRCaFFCM3k3dWdLUC14U2V3cGk5MGR4MHRJOVRFUHR4ZEltcDBBQ3RoSlhtVkxKYlRCWWlXMy04aHQyemN1N04xOTI2LU55ZjhwZUY3a1ZCVnNNRjlQcg?oc=5",
         "pubDate": "2022-05-09 07:00"
       },
       {
         "keyword": "恩智浦(NXP)",
-        "title": "VSMC斥资78亿美元在新加坡开设晶圆厂，押注“实体人工智能”需求 - The Business Times",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGNxSVdaNWdERGJzN2ZIUXIwalhtUjNrM3I1cWNvNzNfNnVDQWpNRVJRQWVKcHpkUmdqQXM4SUQxZkQ3aEI4N0Z6dDZ6b3pZQ2Z4X0pXRUxHSy1heWc1b0dTZGVpUFU0aWUxVi1QVEZISkRGdXNOTDlSUFY3OFluZVlvR21jYUxCS2lYbXhfRzNvNXE5SEh2SXVDNlprR0ZsMDRpTWJkN2RpNGZRRHcyY2pQVThRT0RIVkE?oc=5",
-        "pubDate": "2026-09-28 07:00"
+        "title": "NXP Semiconductors Cut to Neutral From Buy by Goldman Sachs - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2ROWkc3ZFAyZzNqYTBsYlJBT2xERldsT0s1T3BhWElJSVhDaTJkRm5pYnR0VkNLV1pCSTlkTkV6cjRMTVFsd2M3NXJGZFExc1VaZFJtd1hWYjlIaUktRnB1SnJ2dmdKT0tqVEFZMnFvTGZaSU1BbkFEMnZLbkdFWFZYMzVwMVNGelItS1diRjBPNFlhV2Q0NWhHaExNdjFfeHFnZWV0WmVsNkhNOGx6NzdUTmJzd2YtZk1TeWdRcWRGYUlNMXNEQWRWd3d1UHYtRHVJa0RkQ0RvaWc?oc=5",
+        "pubDate": "2026-12-03 17:17"
       },
       {
         "keyword": "恩智浦(NXP)",
-        "title": "NXP Semiconductors to Focus on Auto Electronics, IoT Businesses in China, Local Head Says - Yicai",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaXRJak1QY1RGSjJpUUNOVzYxaFpMd3M2Q09TSGpkVktTRTZTUmxzVDhQeFh5UkZCdng3d2RDalhqY1BCVmJXalBoRXJoM0w4VlIzSTM5RVhUcksxanQwLVFDOE9jbm5pVkhyYUl6MHQwZEpIdTdta1FpUWxQUWVrNjA3U29IcUdJUUR3NmpwTjZQdEZ0RU5BNm5aN0dSbnRXNWE4VEpzQXJ1M1ViQnp4RC1HNUxYcFpob3lQTA?oc=5",
-        "pubDate": "2018-09-05 07:00"
+        "title": "Goldman Sachs将NXP Semiconductors评级从“买入”下调至“中性”，目标价从325美元下调至300美元 - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41Mm1oN2xCall6a1Ixa3hMeVdzMnJjaklmbTdwZngwVDFqRUtieHQ3TGptYXNiMXVjeG0xUEtORlJhSmNFWWU4UWh2Y01Pams4VW9jVklnUzVUNnVkck9nQmxRZ0luUjgxQkNRXzVR?oc=5",
+        "pubDate": "2026-12-03 13:31"
       },
       {
         "keyword": "恩智浦(NXP)",
-        "title": "Semiconductor Shares Jump. Wolfspeed up 10%; SOXL up 5%; TSMC, ON Semiconductor, Micron, NXP Semiconductors up 3% - Tiger Brokers",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15UGhxZmh2WGt0LWl3QmFhWjhmeXgwaFlRM0FzZUdIMElkNnhZRVhfUHE2UVFFczNxYlRxQjNLVmJ0RUlZWkl5bEZtaS1FaWw0VnY0MEln?oc=5",
-        "pubDate": "2025-06-10 07:00"
+        "title": "印度又觉得自己行了：荷兰芯片企业不想选中国，选我 - 观察者网",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11THNEbEQ1NkNpNVdHaU12VENuRUtSQW9jdjFiRmFBckRLdC0yQmVGSHF6Z0RvMVFNN08wTHQ2RDh3dEZQMTZuVFA3YndNWDl2UEs3b2p4M0dyVEIzYkp4c082UFZ4QVNVT2c?oc=5",
+        "pubDate": "2026-03-05 08:00"
       },
       {
         "keyword": "英飞凌",
@@ -352,9 +320,9 @@
       },
       {
         "keyword": "英飞凌",
-        "title": "华邦电子11.2亿美元收购英飞凌NOR Flash与F-RAM业务，重启Spansion品牌 - 电子工程专辑EE Times China",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MY0tOUlE2WW1qbmRfS0VSdkpBbjh1dTNNRVJITW03WnpNV3hlb0VEUEhRV25YN0FOeDYzeWIybm9Lek9EN2xqb0NHYUNMaEtMU081UEF5YS1PTzVE?oc=5",
-        "pubDate": "2026-09-17 07:00"
+        "title": "陈立武投资的印度芯片公司，被英飞凌收购了 - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUVWa2ZmaFpzSTc5VHJCY1hwei02bm5MNXZPYUY5cVB6UjZYRlBTMzktdVU1UFRhZ05BM2hzVmJQb0s1T2NWcGR1ZUZaQWV3N0I3Yk4xSHJlNU1RQlhIdFVERklSVUxlNjFDYlNzeEpFUnF5a0hBY2hBV0ZrNjNzX292LVo5T1RL?oc=5",
+        "pubDate": "2026-08-26 07:00"
       },
       {
         "keyword": "意法半导体(ST)",
@@ -400,15 +368,15 @@
       },
       {
         "keyword": "瑞萨",
-        "title": "全球电力半导体市场前15名公司 - Spherical Insights",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWFqWGxiMko3MHRuWU9xYjNwMTFMc3RackZ2ZEtUdXJSN3cyV2ltUE9HUFd2d3NsS3I4WEd2Nm1TZXpsRnpXcGxTeXZJeC1qeHgxcUhYdHA4c25JT3Q2YnlSeFcyWGZEQXUxZXRYNUk1Nm4zOUl4LVNmZzJ4RmhHUUtPeGpkTkZhczUtZTAzdDZvX1lkMGdNbW1Ecm1KelBWbzU5NUR1SWhnUEl6ak5uMlI0eDRWZENmZWRucG9hWVNLUQ?oc=5",
-        "pubDate": "2026-11-08 12:12"
+        "title": "59亿美元！瑞萨正式宣布收购Dialog - 电子工程专辑EE Times China",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55dzcwMVlSSzUwNzR4dlBzdi1QZmlJM242N2VwNjVQNTJJUHV5T2tuWXk2c080RnMxaWd2b1FrS2tjUVFlUUlmdVZCaFRHZDFRSFE?oc=5",
+        "pubDate": "2021-02-09 08:00"
       },
       {
         "keyword": "瑞萨",
-        "title": "SiC与GaN：功率半导体百年变局，2030年市场将破百亿美元 - 电子工程专辑EE Times China",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EbjZlcFZPbUZUamN4SUtOR1FZV2lscldqbnpVbktxbG9YaFpHbTl6R1JaTHpWX1BpTjMyV2x3ZmhrUWpLVy14d1dTQTVuRWwzbEtJ?oc=5",
-        "pubDate": "2026-01-12 08:00"
+        "title": "瑞萨宣布马来西亚工厂已恢复有限度的生产 - view.inews.qq.com",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbEc4UWJkREh6MG9RM2hIUUpvRE0yUDFNS251N1BuS29MblVTd0JUN3ROVE5YLTIwY09kZjBDWEtWRHA2SGs5OXFpT2xIUzh0NERXSnZuOA?oc=5",
+        "pubDate": "2020-03-27 07:00"
       },
       {
         "keyword": "微芯科技(Microchip)",
