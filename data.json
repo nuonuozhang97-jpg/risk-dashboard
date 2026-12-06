@@ -1,70 +1,118 @@
 {
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05T05:48:51.053358+00:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T05:34:09.556955+00:00",
   "categories": {
     "earthquake": [
       {
-        "magnitude": 4.9,
-        "place": "77公里 东南偏东 Pangai 汤加",
-        "time": "2026-12-05 04:15",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+        "magnitude": 4.5,
+        "place": "92公里 西南 Modisi 印度尼西亚",
+        "time": "2026-12-05 22:23",
+        "depth_km": 123.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
         "tsunami": 0
       },
       {
         "magnitude": 4.7,
-        "place": "232公里 东 Lospalos Timor Leste",
-        "time": "2026-12-05 03:36",
+        "place": "88公里 西北 Campo Verde 秘鲁",
+        "time": "2026-12-05 21:55",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "103公里 NNE Tatsugō 日本",
+        "time": "2026-12-05 20:28",
+        "depth_km": 74.4,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.8,
+        "place": "south the Kermadec Islands",
+        "time": "2026-12-05 19:22",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
         "tsunami": 0
       },
       {
         "magnitude": 4.5,
-        "place": "77公里 西南偏南 Severo-Kuril’sk 俄罗斯",
-        "time": "2026-12-05 02:36",
-        "depth_km": 80.5,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 6.4,
-        "place": "斐济 区域",
-        "time": "2026-12-04 22:15",
-        "depth_km": 575.3,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5,
-        "place": "Prince Edward Islands 区域",
-        "time": "2026-12-04 18:30",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.3,
-        "place": "113公里 西北偏西 Lata Solomon Islands",
-        "time": "2026-12-04 12:47",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.1,
-        "place": "west Macquarie Island",
-        "time": "2026-12-04 11:07",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+        "place": "83公里 南东南 Mil’kovo 俄罗斯",
+        "time": "2026-12-05 15:45",
+        "depth_km": 132.3,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
         "tsunami": 0
       },
       {
         "magnitude": 4.9,
-        "place": "South Sandwich Islands 区域",
-        "time": "2026-12-04 09:18",
+        "place": "96公里 东南 Ozernovskiy 俄罗斯",
+        "time": "2026-12-05 13:55",
+        "depth_km": 56.2,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.8,
+        "place": "237公里 南东南 Sarangani 菲律宾",
+        "time": "2026-12-05 13:06",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "55公里 NNE Tocopilla 智利",
+        "time": "2026-12-05 12:46",
+        "depth_km": 69.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.7,
+        "place": "40公里 南东南 San Mateo del Mar 墨西哥",
+        "time": "2026-12-05 10:40",
+        "depth_km": 50.2,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.7,
+        "place": "South Sandwich Islands 区域",
+        "time": "2026-12-05 09:17",
+        "depth_km": 116.0,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "23公里 西 Palora Ecuador",
+        "time": "2026-12-05 09:12",
+        "depth_km": 151.4,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "237公里 WSW Adak Alaska",
+        "time": "2026-12-05 07:57",
+        "depth_km": 1.3,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaxhvl",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "131公里 南 Severo-Kuril’sk 俄罗斯",
+        "time": "2026-12-05 07:12",
+        "depth_km": 35,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 6.1,
+        "place": "southern East 太平洋 Rise",
+        "time": "2026-12-05 05:49",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
         "tsunami": 0
       }
     ],
@@ -76,28 +124,58 @@
         "pubDate": "2026-12-02 07:31"
       },
       {
-        "title": "绿色（低） 地震 (震级6.4级, 深度:575.302公里) 斐济 Region 04/12/2026 22:15 , No people affected 100km.",
-        "description": "On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:575.302km.",
+        "title": "绿色（低） 地震 (震级6.1级, 深度:10公里) Southern East 太平洋 Rise 05/12/2026 05:49 , 未知.",
+        "description": "On 12/5/2026 5:49:35 AM, an earthquake occurred in Southern East Pacific Rise potentially affecting [unknown]. The earthquake had Magnitude 6.1M, Depth:10km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581137",
+        "pubDate": "2026-12-05 06:10"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 05/12/2026, a forest fire started in Australia,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034260",
+        "pubDate": "2026-12-06 00:02"
+      },
+      {
+        "title": "绿色（低） 地震 (震级6.4级, 深度:571公里) 斐济 Region 04/12/2026 22:15 , No people affected 100km.",
+        "description": "On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:571km.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057",
         "pubDate": "2026-12-04 22:35"
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 04/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241",
-        "pubDate": "2026-12-05 04:02"
+        "description": "On 04/12/2026, a forest fire started in Australia,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034261",
+        "pubDate": "2026-12-06 00:02"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Chad",
+        "description": "On 04/12/2026, a forest fire started in Chad,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034250",
+        "pubDate": "2026-12-06 00:03"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 04/12/2026, a forest fire started in Australia,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034251",
+        "pubDate": "2026-12-05 20:03"
       },
       {
         "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 04/12/2026, a forest fire started in South Sudan,  until 04/12/2026.",
+        "description": "On 04/12/2026, a forest fire started in South Sudan,  until 05/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034237",
         "pubDate": "2026-12-04 16:02"
       },
       {
         "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 04/12/2026, a forest fire started in South Sudan,  until 04/12/2026.",
+        "description": "On 04/12/2026, a forest fire started in South Sudan,  until 05/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034238",
         "pubDate": "2026-12-04 16:02"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 04/12/2026, a forest fire started in Australia,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241",
+        "pubDate": "2026-12-05 08:03"
       },
       {
         "title": "绿色（低） 警报 for 热带气旋 XAVIER-26. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
@@ -113,7 +191,7 @@
       },
       {
         "title": "绿色（低） 警报 for 热带气旋 BERTRAND-27. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
-        "description": "From 03/12/2026 to 05/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+        "description": "From 03/12/2026 to 06/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
         "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
         "pubDate": "2026-12-04 08:05"
       },
@@ -125,39 +203,9 @@
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 03/12/2026, a forest fire started in Australia,  until 03/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034213",
-        "pubDate": "2026-12-03 16:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 02/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034214",
-        "pubDate": "2026-12-03 16:02"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 02/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
-        "pubDate": "2026-12-03 20:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Ghana",
-        "description": "On 02/12/2026, a forest fire started in Ghana,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034239",
-        "pubDate": "2026-12-05 04:04"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 02/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034225",
-        "pubDate": "2026-12-04 04:03"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Nigeria",
-        "description": "On 02/12/2026, a forest fire started in Nigeria,  until 04/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034226",
-        "pubDate": "2026-12-04 04:04"
+        "description": "On 03/12/2026, a forest fire started in Australia,  until 05/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034246",
+        "pubDate": "2026-12-05 20:04"
       }
     ],
     "typhoon": [],
@@ -169,28 +217,28 @@
     "forex": [
       {
         "pair": "美元/人民币",
-        "rate": 6.68,
-        "date": "2026-12-05"
+        "rate": 6.69,
+        "date": "2026-12-06"
       },
       {
         "pair": "欧元/美元",
         "rate": 1.0823,
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "pair": "美元/日元",
-        "rate": 160.73,
-        "date": "2026-12-05"
+        "rate": 160.74,
+        "date": "2026-12-06"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.2294,
-        "date": "2026-12-05"
+        "rate": 7.2403,
+        "date": "2026-12-06"
       },
       {
         "pair": "英镑/美元",
         "rate": 1.297,
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "bond_yields": [],
@@ -300,9 +348,9 @@
       },
       {
         "keyword": "英飞凌",
-        "title": "欣锐、伟世通与英飞凌达成三方合作，联合开发基于GaN BDS技术的单级OBC - 国际充换电网",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjcGVxTDFlZ3lDX3k5b1h0X2l0NmJzZzcwUnhQa2VDZENOVEx2TVV4M0Q0RjRrR2VuenNsOUhLVlJOR3NNUm9OejYwWDBBSnBVRDZIUnMxNTU?oc=5",
-        "pubDate": "2026-11-13 07:09"
+        "title": "陈立武投资的印度芯片公司，被英飞凌收购了 - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUVWa2ZmaFpzSTc5VHJCY1hwei02bm5MNXZPYUY5cVB6UjZYRlBTMzktdVU1UFRhZ05BM2hzVmJQb0s1T2NWcGR1ZUZaQWV3N0I3Yk4xSHJlNU1RQlhIdFVERklSVUxlNjFDYlNzeEpFUnF5a0hBY2hBV0ZrNjNzX292LVo5T1RL?oc=5",
+        "pubDate": "2026-08-26 07:00"
       },
       {
         "keyword": "英飞凌",
@@ -312,15 +360,9 @@
       },
       {
         "keyword": "英飞凌",
-        "title": "陈立武投资的印度芯片公司，被英飞凌收购了 - Sohu",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUVWa2ZmaFpzSTc5VHJCY1hwei02bm5MNXZPYUY5cVB6UjZYRlBTMzktdVU1UFRhZ05BM2hzVmJQb0s1T2NWcGR1ZUZaQWV3N0I3Yk4xSHJlNU1RQlhIdFVERklSVUxlNjFDYlNzeEpFUnF5a0hBY2hBV0ZrNjNzX292LVo5T1RL?oc=5",
-        "pubDate": "2026-08-26 07:00"
-      },
-      {
-        "keyword": "意法半导体(ST)",
-        "title": "2035年飞行时间深度传感器市场展望：机器人需求支撑两位数复合年增长率 - 新闻和统计 - IndexBox",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcExGcHpsYzNrNDRvTE9iUkJoVWtOb0dnR2dfVGNCUFFkZmUzNHFvRUlmOXJWU3FGM2Q0WlZORG1Wb01vc2hEc2ZJdTEzNEtla2JsVG96VnRHZlMwMHZ1LUR2ZFQ0dVhsZHZUU1VMUl90dUd3OHhtU2x2UnB1eTRiTmhqYks5cHVnaE1uWjVIUS1aRFZzaEE2SWlwS2tnTXl0eV95Y3pLUEN3Qi1la0U4MEtTbTRxNXJSa1NkWWwwU0dzN0M3NFg4dFNLV0Fha2l6QnlNMlR1NTJ2ZmxIeVBRVG5B?oc=5",
-        "pubDate": "2026-12-03 11:16"
+        "title": "华邦电子11.2亿美元收购英飞凌NOR Flash与F-RAM业务，重启Spansion品牌 - 电子工程专辑EE Times China",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MY0tOUlE2WW1qbmRfS0VSdkpBbjh1dTNNRVJITW03WnpNV3hlb0VEUEhRV25YN0FOeDYzeWIybm9Lek9EN2xqb0NHYUNMaEtMU081UEF5YS1PTzVE?oc=5",
+        "pubDate": "2026-09-17 07:00"
       },
       {
         "keyword": "意法半导体(ST)",
@@ -333,6 +375,12 @@
         "title": "欧洲半导体股票上涨2-3%，STMicroelectronics、ASML和ASMI表现突 - 富途牛牛",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFN6LWU4OVhfY0d2cFJtNDVTcjN6SjFCZE45bkgtTVEyMXBwY2hKSUpxQ0dlX3JIZkVUcV9aeHRMM2tCUGYxSzZBYzR4aG9LUFE1eUlUVVgxOEo1MkJXeThmN0h5S3djSWNSUVVHNUZWa0NJQlQ1ZEtISWpRZEJIYXhmbVp6bDYtYmZFRHEybWIyUzhZQldEQlplR3BjeC0zQmVUdEIwZjlLYTBMc0tN?oc=5",
         "pubDate": "2026-09-21 07:00"
+      },
+      {
+        "keyword": "意法半导体(ST)",
+        "title": "Sanan-STMicro JV Finishes Building USD3 Billion SiC Wafer Factory in Chongqing - 一财全球Yicai Global",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0tQbTc4X1ZBM2s0TjBKZUpmQjR4VEZnWmZzeEVvN0djZXBaNWxfejE2Z3k3amtYU21Rb01COEZPMHFUdVNDYWxXVEJPMV83UXl6emdQZ3F3Y1kxd282TXUzUGprT0ZKMXpNRnFnLUl6OFR0dlFzcUhGLUFWeXJDNVlaOXpZTEpncXd6dFJORlhvdG9GeVNHaks3X1FEdWZWd3hudDF5YVE0cnNUVkY3OQ?oc=5",
+        "pubDate": "2025-02-28 08:00"
       },
       {
         "keyword": "亚德诺(ADI)",
@@ -348,9 +396,9 @@
       },
       {
         "keyword": "亚德诺(ADI)",
-        "title": "Press Release: Analog Devices to Acquire Alif Semiconductor, Adding an AI-Native Processing Platform to Advance Physical Intelligence for the Next Generation of Real-World Systems - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYlQ4aFd4SEdDTnlDQWU3ZmRQMC12dkVlWWN6dmp1M3JhVWR4U3dqekNUNVBsN0o5aHpRTEFtOWJGUGgyRDIwUXZkeGJBaTJPOUlyMURLZzdwUUNhbWtjSXJ6MjN0QzhNMmZORlpFWldKUFdhbTNOdWp2b1BFMlVkVGhJanNXM0gxM2xneVVDSWlPRjdFc0h4MkRmZFA2ZVQ2VUk0NTNIem01QUF1dURYU2F2SHJrYjl3dVV6S0Z0M1NqaXBhVFhFcXVteWZRajdnbWhydGloZE15OEZGTmZzTEc5Q0U?oc=5",
-        "pubDate": "2026-09-09 07:00"
+        "title": "Analog Devices完成对Alif Semiconductor 的收购 - 美通社",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WVDdEcWFDWDJBYUNiQ3lFNWlKOWJtNFQtLVVEaS1NOW0tVXVLUi1qalk1X01OZEp2Wk8wMVdnX2k0M1hKZXpQaTJmaThVd01ZeXRvUUg5UQ?oc=5",
+        "pubDate": "2026-11-04 08:00"
       },
       {
         "keyword": "瑞萨",
@@ -378,15 +426,15 @@
       },
       {
         "keyword": "微芯科技(Microchip)",
-        "title": "Rosenblatt维持Microchip Technology“买入”评级，目标价115美元不变 - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GTDRlVVV4NnN6N1lGczBYQ1RMVVN2dTdka0s3UUJjaGpkWFNJT29JZ19zNWlLNlVvUEtYN21YWVNxa0E4OE9tVWk3cGRMZ2E3OFBQUVpwcmxLbDZYRl9VRjZHaDRQaVVWbl9GRQ?oc=5",
-        "pubDate": "2026-12-01 12:53"
+        "title": "美洲科技：半导体：SIA数据显示10月变化差于季节性 - 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGk0cEgtdGdZcWs1Q0JpdjZzdzJrcFVFaXpDZE1EU1NTMFpza254VVpGNjNMQ1psbTNHakFsNzk4YmJLVzhNRmdKX1dFN05QZmxuVnhDUF9sVlVHMDBjaUJjcUZPbTd5Z0FMbkFyMFB3WEJMS0VudUN1NVNKNWVkM0syZlljS2hVejRRSmpUbFRFZnhjM2NpbHhPTHVBejRRcHladzhpR2l3SnpETjBXUEltTHY3NjJsOEg2UUlB?oc=5",
+        "pubDate": "2026-12-05 06:06"
       },
       {
         "keyword": "微芯科技(Microchip)",
-        "title": "超低功耗微控制器市场展望2035：边缘AI与长寿命物联网需求加速增长 - 新闻和统计 - IndexBox",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPX2R1S1hrbW96VnBLZTRTZG1wRTA4RlRSUDFYNUZwRGVlbHpUTWh1NzNHTzFkbWtKQ19Hc1g5Qjl1YlNxalZmc1ZmQS1wdXhMMWJCNmQxQlI3TE5QQm9iaWJLLVluQXp0eEYwSGdSSEl2UVFuaEJHTm1FRF90alVKdWd4WG1PS3pPdHlDeHdTUlpqWTFqWU5yRldIaW85MHZieHYzcGJBQjlodXotTDFGM3YwTm1RRGtVX21iRzQ5c2ZSdlJxeDYtTTh2d19taTY1dHc1bmhva3o3SGlBYWlSaWk1cHVBTnQ1dVJVYjZOUQ?oc=5",
-        "pubDate": "2026-12-02 04:16"
+        "title": "Needham维持Microchip Technology“买入”评级，目标价85美元不变 - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRG96RDB1S0N0SlBvSndLa1NBMjlkR2R4UGRWdXlpbHFiLXYwNDM2S0MzTGVNdGVOTTFpOGNQVW9KTTRkV0Z3OF9mWVdqYVh3ZUdWZ2paVEZzS05rWk13TTJTcjQ2N1pDOGd4cQ?oc=5",
+        "pubDate": "2026-12-01 18:33"
       }
     ]
   }
