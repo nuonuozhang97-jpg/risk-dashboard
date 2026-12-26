@@ -1,139 +1,85 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T04:25:21.257527+00:00",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T04:23:22.804418+00:00",
   "categories": {
     "earthquake": [
       {
-        "magnitude": 4.5,
-        "place": "93公里 西南偏南 Atocha Bolivia",
-        "time": "2026-12-25 03:29",
-        "depth_km": 236.4,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+        "magnitude": 4.6,
+        "place": "23公里 东南 Kushima 日本",
+        "time": "2026-12-26 01:53",
+        "depth_km": 48.7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
         "tsunami": 0
       },
       {
-        "magnitude": 4.8,
-        "place": "17公里 WSW Orkney 南非",
-        "time": "2026-12-25 02:47",
+        "magnitude": 5.5,
+        "place": "199公里 北 Palu 印度尼西亚",
+        "time": "2026-12-25 21:52",
+        "depth_km": 35,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "135公里 西南 Puerto Madero 墨西哥",
+        "time": "2026-12-25 15:18",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
         "tsunami": 0
       },
       {
-        "magnitude": 4.8,
-        "place": "2公里 南 Yamato 日本",
-        "time": "2026-12-24 23:00",
-        "depth_km": 106.9,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+        "magnitude": 4.5,
+        "place": "74公里 东 Kyzyl-Eshme Kyrgyzstan",
+        "time": "2026-12-25 14:46",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
         "tsunami": 0
       },
       {
         "magnitude": 5,
-        "place": "Southwest 印度n Ridge",
-        "time": "2026-12-24 17:35",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
+        "place": "South Sandwich Islands 区域",
+        "time": "2026-12-25 11:45",
+        "depth_km": 114.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
         "tsunami": 0
       },
       {
         "magnitude": 5.1,
-        "place": "130公里 南 Kokopo 巴布亚新几内亚",
-        "time": "2026-12-24 16:59",
+        "place": "173公里 东南偏东 Gizo Solomon Islands",
+        "time": "2026-12-25 09:16",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5,
-        "place": "17公里 NNE Dharamsala 印度",
-        "time": "2026-12-24 16:23",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.5,
-        "place": "western 印度n-Antarctic Ridge",
-        "time": "2026-12-24 15:25",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.5,
-        "place": "17公里 东北偏东 San Clemente 智利",
-        "time": "2026-12-24 14:41",
-        "depth_km": 93.2,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.3,
-        "place": "76公里 南东南 Pondaguitan 菲律宾",
-        "time": "2026-12-24 14:37",
-        "depth_km": 114.9,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.2,
-        "place": "78公里 WSW Tuapejat 印度尼西亚",
-        "time": "2026-12-24 14:22",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5,
-        "place": "south the 斐济",
-        "time": "2026-12-24 12:47",
-        "depth_km": 530.8,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.5,
-        "place": "83公里 东北偏东 Puerto Ocopa 秘鲁",
-        "time": "2026-12-24 07:40",
-        "depth_km": 121.3,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.7,
-        "place": "13公里 西南偏南 Santiago Tepextla 墨西哥",
-        "time": "2026-12-24 07:03",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.4,
-        "place": "太平洋-Antarctic Ridge",
-        "time": "2026-12-24 05:55",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.8,
-        "place": "15公里 NNE Netrakona Bangladesh",
-        "time": "2026-12-24 05:23",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
         "tsunami": 0
       }
     ],
     "gdacs": [
       {
+        "title": "绿色（低） 地震 (震级5.5级, 深度:35公里) 印度尼西亚 25/12/2026 21:52 , 260千 MMI IV.",
+        "description": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
+        "pubDate": "2026-12-25 22:06"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 巴西",
+        "description": "On 23/12/2026, a forest fire started in Brazil,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
+        "pubDate": "2026-12-25 20:00"
+      },
+      {
         "title": "绿色（低） 警报 for 热带气旋 ZITA-26. 受影响人口（等级 1 (120 公里/小时) 及以上风速） 0 (0 Tropical Storm).",
-        "description": "From 22/12/2026 to 24/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+        "description": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
         "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
         "pubDate": "2026-12-22 08:20"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 22/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+        "pubDate": "2026-12-25 20:00"
+      },
+      {
         "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 22/12/2026, a forest fire started in South Sudan,  until 24/12/2026.",
+        "description": "On 22/12/2026, a forest fire started in South Sudan,  until 25/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
         "pubDate": "2026-12-25 00:00"
       },
@@ -144,46 +90,22 @@
         "pubDate": "2026-12-23 00:00"
       },
       {
-        "title": "绿色（低） 地震 (震级5.5级, 深度:118.503公里) 美国 21/12/2026 20:47 , Few people affected MMI III.",
-        "description": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
-        "pubDate": "2026-12-21 20:53"
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 21/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
+        "pubDate": "2026-12-25 12:00"
       },
       {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 21/12/2026, a forest fire started in Central African Republic,  until 24/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
-        "pubDate": "2026-12-25 04:00"
+        "title": "绿色（低） 森林火灾 警报 Central African Republic, South Sudan",
+        "description": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
+        "pubDate": "2026-12-25 16:00"
       },
       {
         "title": "绿色（低） 洪水 警报 Democratic Republic of Congo",
         "description": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
         "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
         "pubDate": "2026-12-22 10:04"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 20/12/2026, a forest fire started in South Sudan,  until 21/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034681",
-        "pubDate": "2026-12-21 16:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Senegal",
-        "description": "On 20/12/2026, a forest fire started in Senegal,  until 24/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
-        "pubDate": "2026-12-25 04:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 20/12/2026, a forest fire started in South Sudan,  until 24/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034734",
-        "pubDate": "2026-12-25 04:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
-        "pubDate": "2026-12-23 16:00"
       },
       {
         "title": "绿色（低） 森林火灾 警报 South Sudan",
@@ -198,22 +120,28 @@
         "pubDate": "2026-12-22 16:00"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 Senegal",
+        "description": "On 20/12/2026, a forest fire started in Senegal,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
+        "pubDate": "2026-12-25 04:01"
+      },
+      {
         "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic,  until 24/12/2026.",
+        "description": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic,  until 25/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
         "pubDate": "2026-12-23 16:00"
       },
       {
         "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
         "pubDate": "2026-12-23 16:00"
       },
       {
-        "title": "绿色（低） 洪水 警报 南非",
-        "description": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
-        "pubDate": "2026-12-24 08:28"
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
+        "pubDate": "2026-12-23 16:00"
       }
     ],
     "typhoon": [],
@@ -226,27 +154,27 @@
       {
         "pair": "美元/人民币",
         "rate": 6.69,
-        "date": "2026-12-25"
+        "date": "2026-12-26"
       },
       {
         "pair": "欧元/美元",
-        "rate": 1.0707,
-        "date": "2026-12-25"
+        "rate": 1.0695,
+        "date": "2026-12-26"
       },
       {
         "pair": "美元/日元",
-        "rate": 161.93,
-        "date": "2026-12-25"
+        "rate": 161.89,
+        "date": "2026-12-26"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.1627,
-        "date": "2026-12-25"
+        "rate": 7.1551,
+        "date": "2026-12-26"
       },
       {
         "pair": "英镑/美元",
         "rate": 1.2788,
-        "date": "2026-12-25"
+        "date": "2026-12-26"
       }
     ],
     "bond_yields": [],
@@ -283,6 +211,18 @@
       },
       {
         "source": "SemiWiki",
+        "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
+        "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/",
+        "pubDate": "Fri, 25 Dec 2026 16:00:36 +0000"
+      },
+      {
+        "source": "SemiWiki",
+        "title": "Synopsys at 40: Four Decades of Technology Innovation",
+        "link": "https://semiwiki.com/eda/synopsys/377888-synopsys-at-40-four-decades-of-technology-innovation/",
+        "pubDate": "Fri, 25 Dec 2026 14:00:06 +0000"
+      },
+      {
+        "source": "SemiWiki",
         "title": "CTO Interview with Graeme Hickey of PQShield",
         "link": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
         "pubDate": "Thu, 24 Dec 2026 18:00:44 +0000"
@@ -298,18 +238,6 @@
         "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
         "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
         "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000"
-      },
-      {
-        "source": "SemiWiki",
-        "title": "CXO Interview with Gilligan Choe of Chips&Media",
-        "link": "https://semiwiki.com/ip/chipsmedia/377789-cxo-interview-with-gilligan-choe-of-chipsmedia/",
-        "pubDate": "Wed, 23 Dec 2026 18:00:12 +0000"
-      },
-      {
-        "source": "SemiWiki",
-        "title": "Did AI Break Cryptography As We Know It?",
-        "link": "https://semiwiki.com/security/pqshield/377645-did-ai-break-cryptography-as-we-know-it/",
-        "pubDate": "Wed, 23 Dec 2026 16:00:03 +0000"
       }
     ],
     "china_policy": [
@@ -344,15 +272,15 @@
       },
       {
         "keyword": "恩智浦(NXP)",
-        "title": "NXP Semiconductors | 4: Statement of changes in beneficial ownership of securities-Officer Hardy Andrew - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmdnZFA4bndhcDVnNmh0aXZnLVNqNm9KM2I1bEJxaE95WlV1ZmI4THdGLUV1aXpMNnp1OUV6YUR3QThjWGd3eWxwbW9faW9nQlJfSkJLWU5ZNlJ0dFZ1cGRBd1g4cGZ2ZW9Hb0EwejdBaTRQNEZlV2lEX19oVnMzQXU2Yi1odzBPLWN6VjZRcDI1bFRmUndueUxOSTFjSTRYTThrT0RHNzdpZzJGTlotT210N0o?oc=5",
-        "pubDate": "2026-11-13 08:00"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
         "title": "Roth Capital将恩智浦的初始评级定为买入，目标价为$300 - Moomoo",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2J6RlZOSkxjUExlYm5DZ0VrSHZHTC1VbUV4X201YkhCcllpTVFtSnpfWVdEeUxoTDRRYXI1VTl6d3N1VWlvOGR2OHluRFJhV0lPTUJxZWFsZF9EWW1pMVlzTVQtQlBudUZCSl9IczdUYVN1ZXpiRXBzTmZ5Nk41T25qUl8tY2xsclhSYmNzSk5YVTk1Tnd2VGI0N2FuRHNrRUhoODdJRmFtcUo1RUo1b3NB?oc=5",
         "pubDate": "2026-12-17 11:33"
+      },
+      {
+        "keyword": "恩智浦(NXP)",
+        "title": "VSMC斥资78亿美元在新加坡开设晶圆厂，押注“实体人工智能”需求 - The Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGNxSVdaNWdERGJzN2ZIUXIwalhtUjNrM3I1cWNvNzNfNnVDQWpNRVJRQWVKcHpkUmdqQXM4SUQxZkQ3aEI4N0Z6dDZ6b3pZQ2Z4X0pXRUxHSy1heWc1b0dTZGVpUFU0aWUxVi1QVEZISkRGdXNOTDlSUFY3OFluZVlvR21jYUxCS2lYbXhfRzNvNXE5SEh2SXVDNlprR0ZsMDRpTWJkN2RpNGZRRHcyY2pQVThRT0RIVkE?oc=5",
+        "pubDate": "2026-09-28 07:00"
       },
       {
         "keyword": "英飞凌",
@@ -386,15 +314,9 @@
       },
       {
         "keyword": "意法半导体(ST)",
-        "title": "European Chip Stocks Rise as U.S. Tech Shares Poised to Open Higher -- Market Talk - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWxTZmJPQzFHYUNSYmU2WDExalVDa3VuX2o3d0lZODBJQWxKbDh6MU5VZ0VaNjFIb1lycVllNmJETTMwZ2doRHgyVWdoaUF1amZ2WjF3c0dYb1BZU1BPZF8xQXRqYjJodFg0VW1HZmppVkhvTEhDNGp5UGJ0WEZCOGgyVmMwNWlWQmFadDNhYlFKVHp2NkZBZw?oc=5",
-        "pubDate": "2026-12-01 09:45"
-      },
-      {
-        "keyword": "亚德诺(ADI)",
-        "title": "ADI展望2027年：物理智能的三大技术与商业趋势 - 电子工程世界（EEWorld）",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RX2lxOU12UlRKWFl4c0c5U1l4a09UdlhpMl95YkdDNjJ2ZHR0eWFKZ0pCTE96bGl1THhjYjhBY2F1SXY3TUVIanVObWpuYl96TExldHRXcFZSS2ZjbmE5Y2V4WQ?oc=5",
-        "pubDate": "2026-12-23 06:18"
+        "title": "China's Geely Inks Multi-Year EV Chips Deal With STMicroelectronics - 一财全球Yicai Global",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJJOFhuTDE5dnFfWHVHanNDY0xHQkV6b2JQTV9vS1VMOG1xckE1dUFZMU5mMWFQcDhSY3BiQ3dKUVJ0X1Nlb1NGQ01mbFJKNVpzVE5lR1ZyWG9LdkFZYTk2TjhUVEFKQ1dicGxNQjAyaV9ObmpLVXlDSWxLbEIxRldzTkpZcjFSWW1YM2ppMWFmQjN3MDFyV3ppZEZUT0NkRFNxLWUzbWkyd0NzSmI5TQ?oc=5",
+        "pubDate": "2024-06-04 07:00"
       },
       {
         "keyword": "亚德诺(ADI)",
@@ -409,16 +331,22 @@
         "pubDate": "2026-11-05 08:00"
       },
       {
-        "keyword": "瑞萨",
-        "title": "2026-2034 年全球自动电压调节器市场规模、增长分析及预测 - Verified Market Reports",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdV9lenZmeE5JNjBvVjk4cWVvM01RYjIxS2F4akNCS1FyTWd0VTk3cUo5UXFTSzREWHB4V09EdUhWczRtLVFuajA5bHhDWHFFNi1SR0JGbHBHM3ZwMXBsWUgyanJ3cDUtZmxXcnVWZC1CQV9SakR3SUdrREpNQlZXMW5ELWZDeGtMdU5qQw?oc=5",
-        "pubDate": "2026-12-19 07:13"
+        "keyword": "亚德诺(ADI)",
+        "title": "Analog Devices完成对Alif Semiconductor 的收购 - 美通社",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WVDdEcWFDWDJBYUNiQ3lFNWlKOWJtNFQtLVVEaS1NOW0tVXVLUi1qalk1X01OZEp2Wk8wMVdnX2k0M1hKZXpQaTJmaThVd01ZeXRvUUg5UQ?oc=5",
+        "pubDate": "2026-11-04 08:00"
       },
       {
         "keyword": "瑞萨",
         "title": "Press Release: GI Partners to Sell Aras to Renesas for $2.25 Billion - 富途牛牛",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkMyNnMwcGNLU1Y5LXBEd3JyQnR0ODEyanhsT1JpUjdkM1dPUzhrZnc4X2hOeWQ4MGZ5RjAwUUw1T2M1bzdhUTRBX3lZMXphTFJURV9CQ1VGUjJsbGRxSFY3dndpY1l4eDY5V0xiSVc2clY5X2sxcXpCdDNGRTlEWkF0UGNDSTRLQkpISkNtaWo2ek1uX3FIQQ?oc=5",
         "pubDate": "2026-12-18 03:02"
+      },
+      {
+        "keyword": "瑞萨",
+        "title": "2026-2034 年全球自动电压调节器市场规模、增长分析及预测 - Verified Market Reports",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdV9lenZmeE5JNjBvVjk4cWVvM01RYjIxS2F4akNCS1FyTWd0VTk3cUo5UXFTSzREWHB4V09EdUhWczRtLVFuajA5bHhDWHFFNi1SR0JGbHBHM3ZwMXBsWUgyanJ3cDUtZmxXcnVWZC1CQV9SakR3SUdrREpNQlZXMW5ELWZDeGtMdU5qQw?oc=5",
+        "pubDate": "2026-12-19 07:13"
       },
       {
         "keyword": "瑞萨",
