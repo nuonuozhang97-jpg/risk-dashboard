@@ -1,63 +1,137 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26T04:23:22.804418+00:00",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T04:01:17.374231+00:00",
   "categories": {
     "earthquake": [
       {
-        "magnitude": 4.6,
-        "place": "23公里 东南 Kushima 日本",
-        "time": "2026-12-26 01:53",
-        "depth_km": 48.7,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.5,
-        "place": "199公里 北 Palu 印度尼西亚",
-        "time": "2026-12-25 21:52",
-        "depth_km": 35,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.9,
-        "place": "135公里 西南 Puerto Madero 墨西哥",
-        "time": "2026-12-25 15:18",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.5,
-        "place": "74公里 东 Kyzyl-Eshme Kyrgyzstan",
-        "time": "2026-12-25 14:46",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5,
-        "place": "South Sandwich Islands 区域",
-        "time": "2026-12-25 11:45",
-        "depth_km": 114.6,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+        "magnitude": 4.7,
+        "place": "30公里 东南 Camiña 智利",
+        "time": "2026-12-27 03:28",
+        "depth_km": 113.0,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
         "tsunami": 0
       },
       {
         "magnitude": 5.1,
-        "place": "173公里 东南偏东 Gizo Solomon Islands",
-        "time": "2026-12-25 09:16",
+        "place": "115公里 东 Sarangani 菲律宾",
+        "time": "2026-12-27 02:30",
+        "depth_km": 96.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "250公里 东 Kuril’sk 俄罗斯",
+        "time": "2026-12-26 22:31",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.3,
+        "place": "South Sandwich Islands 区域",
+        "time": "2026-12-26 21:29",
+        "depth_km": 116.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.5,
+        "place": "190公里 南东南 Baubau 印度尼西亚",
+        "time": "2026-12-26 21:08",
+        "depth_km": 639.4,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5,
+        "place": "77公里 西北偏西 Diego de Almagro 智利",
+        "time": "2026-12-26 14:57",
+        "depth_km": 34.7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.1,
+        "place": "0公里 西北偏西 Yunjin 中国",
+        "time": "2026-12-26 08:58",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "49公里 NNE Chamba 印度",
+        "time": "2026-12-26 08:56",
+        "depth_km": 21.8,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "Mid-印度n Ridge",
+        "time": "2026-12-26 07:41",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "183公里 东南 Gizo Solomon Islands",
+        "time": "2026-12-26 05:05",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly",
         "tsunami": 0
       }
     ],
     "gdacs": [
       {
+        "title": "绿色（低） 地震 (震级5.5级, 深度:639.433公里) 印度尼西亚 26/12/2026 21:08 , Few people affected 100km.",
+        "description": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496",
+        "pubDate": "2026-12-26 21:18"
+      },
+      {
+        "title": "橙色（中） 地震 (震级5.1级, 深度:10公里) 中国 26/12/2026 08:58 , 20 million 100km.",
+        "description": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+        "pubDate": "2026-12-26 09:18"
+      },
+      {
         "title": "绿色（低） 地震 (震级5.5级, 深度:35公里) 印度尼西亚 25/12/2026 21:52 , 260千 MMI IV.",
         "description": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
         "pubDate": "2026-12-25 22:06"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751",
+        "pubDate": "2026-12-26 08:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+        "pubDate": "2026-12-26 16:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
+        "description": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034755",
+        "pubDate": "2026-12-26 16:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 23/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
+        "pubDate": "2026-12-26 08:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 23/12/2026, a forest fire started in Central African Republic,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
+        "pubDate": "2026-12-27 00:01"
       },
       {
         "title": "绿色（低） 森林火灾 警报 巴西",
@@ -72,76 +146,34 @@
         "pubDate": "2026-12-22 08:20"
       },
       {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 22/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
-        "pubDate": "2026-12-25 20:00"
-      },
-      {
         "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 22/12/2026, a forest fire started in South Sudan,  until 25/12/2026.",
+        "description": "On 22/12/2026, a forest fire started in South Sudan,  until 26/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
         "pubDate": "2026-12-25 00:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 22/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034760",
+        "pubDate": "2026-12-27 00:01"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 22/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034753",
+        "pubDate": "2026-12-26 08:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 22/12/2026, a forest fire started in Central African Republic,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+        "pubDate": "2026-12-25 20:00"
       },
       {
         "title": "绿色（低） 森林火灾 警报 阿根廷",
         "description": "On 22/12/2026, a forest fire started in Argentina,  until 23/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
         "pubDate": "2026-12-23 00:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 21/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034739",
-        "pubDate": "2026-12-25 12:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic, South Sudan",
-        "description": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
-        "pubDate": "2026-12-25 16:00"
-      },
-      {
-        "title": "绿色（低） 洪水 警报 Democratic Republic of Congo",
-        "description": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
-        "pubDate": "2026-12-22 10:04"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 20/12/2026, a forest fire started in South Sudan,  until 23/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034687",
-        "pubDate": "2026-12-22 12:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034703",
-        "pubDate": "2026-12-22 16:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Senegal",
-        "description": "On 20/12/2026, a forest fire started in Senegal,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034740",
-        "pubDate": "2026-12-25 04:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
-        "pubDate": "2026-12-23 16:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034725",
-        "pubDate": "2026-12-23 16:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 20/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034726",
-        "pubDate": "2026-12-23 16:00"
       }
     ],
     "typhoon": [],
@@ -154,27 +186,27 @@
       {
         "pair": "美元/人民币",
         "rate": 6.69,
-        "date": "2026-12-26"
+        "date": "2026-12-27"
       },
       {
         "pair": "欧元/美元",
-        "rate": 1.0695,
-        "date": "2026-12-26"
+        "rate": 1.0707,
+        "date": "2026-12-27"
       },
       {
         "pair": "美元/日元",
-        "rate": 161.89,
-        "date": "2026-12-26"
+        "rate": 161.92,
+        "date": "2026-12-27"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.1551,
-        "date": "2026-12-26"
+        "rate": 7.1627,
+        "date": "2026-12-27"
       },
       {
         "pair": "英镑/美元",
         "rate": 1.2788,
-        "date": "2026-12-26"
+        "date": "2026-12-27"
       }
     ],
     "bond_yields": [],
@@ -247,42 +279,6 @@
     ],
     "competitor_news": [
       {
-        "keyword": "德州仪器(TI)",
-        "title": "半导体巨头布局后量子密码：德州仪器与SealSQ签署系列协议 采购并开发相关产品 - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjQxTnVJd1B5Q1BVY3pWLVBOeWVieFBtdV9BVHprYnJuNmtOUGNpUUp2ZDlONGVzR1pTVmh2ZzlVcDhSSUpfVzNJSW9USnJrSGlEdmRlcWpTMWhxeHJMQ3dBMXhKdGZnN2Y3SDM3SDBNMXB2WGgzZjF1bmdVbV9yU0VjV3JyWnI1aV8zU2ZhcGszMHJOSXZrX1JETi1pZTJtS1pnUzN4YTdXeUhqVFBtUTFvcXNCTVJTNFhr?oc=5",
-        "pubDate": "2026-12-09 08:00"
-      },
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "AI半导体仍在上涨，为何基金开始抛售设备股？ - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJMYzhiQWFPYkEtaUtJT2pRRmFUNjZDUGkyZTAyT1lIdlFkMlVmaXRlajJfNTRwSnZESFl5M3ZaUl9FbkJNVjRqbS1qNmFzLXRxVXgxd0EtaWUycDVxWXNUTl93QVNkdWhUUWRpeTZ2OHZ2T01pSDhWeTFqaUg1dEd1T3hrTmJoTEpGYzZRZEhfaVhwdHJaTng4TlJmNEU1MXBubnN3MA?oc=5",
-        "pubDate": "2026-07-14 07:00"
-      },
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "传TI就收购芯科科技进行谈判，交易估值约70亿美元 - 电子工程专辑EE Times China",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRkUxREJmWkVFMTF2ZUJpNTZ1SUtjUENUcXZiVWU3TEZEYlZ2VWhmbXBBaG5aaENnNjB6am5taDdhUlpfUjZMRjVEdjhNeEZ6Z3hENE5MMFltWEUx?oc=5",
-        "pubDate": "2026-02-04 08:00"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "恩智浦为VSMC贷款义务提供最高$4.8亿的担保 - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWlpVXFsTkpzRXRFNW5pampJRncxampoT1pPZlRMZU9lSFgwb1ZramNabkRKdnVPMWdBUU1Va3hTdTdlRFU5eWJ5VmxZQ0tBMnV2a2tHWnVKRVBhbE52d1FvUng1cEhpUkxXSDJ1WFc2aG5ycmhvRE1CQ3dLekZZbUNaUmF4Rk9mcmx3c0dMam9DTjdta21WdUdqaUlGNk9Fanp1SElCcUl2Y0x0VWc?oc=5",
-        "pubDate": "2026-12-11 11:52"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "Roth Capital将恩智浦的初始评级定为买入，目标价为$300 - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2J6RlZOSkxjUExlYm5DZ0VrSHZHTC1VbUV4X201YkhCcllpTVFtSnpfWVdEeUxoTDRRYXI1VTl6d3N1VWlvOGR2OHluRFJhV0lPTUJxZWFsZF9EWW1pMVlzTVQtQlBudUZCSl9IczdUYVN1ZXpiRXBzTmZ5Nk41T25qUl8tY2xsclhSYmNzSk5YVTk1Tnd2VGI0N2FuRHNrRUhoODdJRmFtcUo1RUo1b3NB?oc=5",
-        "pubDate": "2026-12-17 11:33"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "VSMC斥资78亿美元在新加坡开设晶圆厂，押注“实体人工智能”需求 - The Business Times",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGNxSVdaNWdERGJzN2ZIUXIwalhtUjNrM3I1cWNvNzNfNnVDQWpNRVJRQWVKcHpkUmdqQXM4SUQxZkQ3aEI4N0Z6dDZ6b3pZQ2Z4X0pXRUxHSy1heWc1b0dTZGVpUFU0aWUxVi1QVEZISkRGdXNOTDlSUFY3OFluZVlvR21jYUxCS2lYbXhfRzNvNXE5SEh2SXVDNlprR0ZsMDRpTWJkN2RpNGZRRHcyY2pQVThRT0RIVkE?oc=5",
-        "pubDate": "2026-09-28 07:00"
-      },
-      {
         "keyword": "英飞凌",
         "title": "英飞凌和日亚化学联合开发µPLS技术 应用于雷克萨斯ES ADB前大灯中 - 盖世汽车社区",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iM0RTdjh0SUhnZEhyRjB6aVJFdW0xS1BvN25KbUppX2s4YTJhZkNDblZkUWdmYkhka1JPaU9pcjBTakRKcWdhOXd2TXZqbl9j?oc=5",
@@ -296,9 +292,9 @@
       },
       {
         "keyword": "英飞凌",
-        "title": "安富利斩获英飞凌2026年度九项大奖，全维度业务能力获高度认可 - 电子工程专辑EE Times China",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pMVdQd0FCaXdDaTBuWGwxUjdQMF9TcFpITms2SG5ITTl2cUxYLWFweWVTVUVPT1JWcU5wY2lYSkYzcUhNWFFtS3ZjUUFJdElNcThj?oc=5",
-        "pubDate": "2026-12-08 08:00"
+        "title": "华邦电子11.2亿美元收购英飞凌NOR Flash与F-RAM业务，重启Spansion品牌 - 电子工程专辑EE Times China",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MY0tOUlE2WW1qbmRfS0VSdkpBbjh1dTNNRVJITW03WnpNV3hlb0VEUEhRV25YN0FOeDYzeWIybm9Lek9EN2xqb0NHYUNMaEtMU081UEF5YS1PTzVE?oc=5",
+        "pubDate": "2026-09-17 07:00"
       },
       {
         "keyword": "意法半导体(ST)",
@@ -338,15 +334,15 @@
       },
       {
         "keyword": "瑞萨",
-        "title": "Press Release: GI Partners to Sell Aras to Renesas for $2.25 Billion - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkMyNnMwcGNLU1Y5LXBEd3JyQnR0ODEyanhsT1JpUjdkM1dPUzhrZnc4X2hOeWQ4MGZ5RjAwUUw1T2M1bzdhUTRBX3lZMXphTFJURV9CQ1VGUjJsbGRxSFY3dndpY1l4eDY5V0xiSVc2clY5X2sxcXpCdDNGRTlEWkF0UGNDSTRLQkpISkNtaWo2ek1uX3FIQQ?oc=5",
-        "pubDate": "2026-12-18 03:02"
-      },
-      {
-        "keyword": "瑞萨",
         "title": "2026-2034 年全球自动电压调节器市场规模、增长分析及预测 - Verified Market Reports",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdV9lenZmeE5JNjBvVjk4cWVvM01RYjIxS2F4akNCS1FyTWd0VTk3cUo5UXFTSzREWHB4V09EdUhWczRtLVFuajA5bHhDWHFFNi1SR0JGbHBHM3ZwMXBsWUgyanJ3cDUtZmxXcnVWZC1CQV9SakR3SUdrREpNQlZXMW5ELWZDeGtMdU5qQw?oc=5",
         "pubDate": "2026-12-19 07:13"
+      },
+      {
+        "keyword": "瑞萨",
+        "title": "功率半导体涨价潮延续，瑞萨电子新一轮调价明年起生效 - 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUx2czV5NVNVOTVRSWlDbFVYdE9Mam1JS0VxVmw3Tl83eE9DZXZCdnlCWVBTQ2tkUHZkdjBhTWtHV18zdFdPenR0ZTVYTTh5UTlqc0hfR0ZmeGtZcU9hZGtrWkdHOVdBTExaS24tWjY2SFpBdDF5Z3N3dWJvNzlWTGhuLTItbVpNb196bzY4SU5Ld1A2R1h4QmMtU0lBSEU3ckxNaUx1OUdQM0dEVzhqTkh3?oc=5",
+        "pubDate": "2026-09-10 01:56"
       },
       {
         "keyword": "瑞萨",
