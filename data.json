@@ -1,90 +1,150 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27T04:01:17.374231+00:00",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T04:31:21.015119+00:00",
   "categories": {
     "earthquake": [
       {
-        "magnitude": 4.7,
-        "place": "30公里 东南 Camiña 智利",
-        "time": "2026-12-27 03:28",
-        "depth_km": 113.0,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.1,
-        "place": "115公里 东 Sarangani 菲律宾",
-        "time": "2026-12-27 02:30",
-        "depth_km": 96.6,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+        "magnitude": 4.6,
+        "place": "24公里 WSW Apongo 秘鲁",
+        "time": "2026-12-28 02:10",
+        "depth_km": 84.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
         "tsunami": 0
       },
       {
         "magnitude": 4.6,
-        "place": "250公里 东 Kuril’sk 俄罗斯",
-        "time": "2026-12-26 22:31",
+        "place": "Chagos Archipelago 区域",
+        "time": "2026-12-28 01:37",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.3,
-        "place": "South Sandwich Islands 区域",
-        "time": "2026-12-26 21:29",
-        "depth_km": 116.6,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.5,
-        "place": "190公里 南东南 Baubau 印度尼西亚",
-        "time": "2026-12-26 21:08",
-        "depth_km": 639.4,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5,
-        "place": "77公里 西北偏西 Diego de Almagro 智利",
-        "time": "2026-12-26 14:57",
-        "depth_km": 34.7,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 5.1,
-        "place": "0公里 西北偏西 Yunjin 中国",
-        "time": "2026-12-26 08:58",
-        "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.6,
-        "place": "49公里 NNE Chamba 印度",
-        "time": "2026-12-26 08:56",
-        "depth_km": 21.8,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
         "tsunami": 0
       },
       {
         "magnitude": 4.9,
-        "place": "Mid-印度n Ridge",
-        "time": "2026-12-26 07:41",
+        "place": "31公里 西北偏西 Fry Greece",
+        "time": "2026-12-27 22:30",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
         "tsunami": 0
       },
       {
-        "magnitude": 4.6,
-        "place": "183公里 东南 Gizo Solomon Islands",
-        "time": "2026-12-26 05:05",
+        "magnitude": 5,
+        "place": "31公里 西南 Ashkāsham Afghanistan",
+        "time": "2026-12-27 22:11",
+        "depth_km": 223.9,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.3,
+        "place": "43公里 西北 Fry Greece",
+        "time": "2026-12-27 22:04",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.8,
+        "place": "234公里 WSW Kavieng 巴布亚新几内亚",
+        "time": "2026-12-27 21:43",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.1,
+        "place": "133公里 西南 Merizo Village Guam",
+        "time": "2026-12-27 21:40",
+        "depth_km": 35,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.8,
+        "place": "211公里 东南 Lorengau 巴布亚新几内亚",
+        "time": "2026-12-27 21:29",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "36公里 西北偏西 Fry Greece",
+        "time": "2026-12-27 21:06",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.7,
+        "place": "Banda Sea",
+        "time": "2026-12-27 20:32",
+        "depth_km": 177.3,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "68公里 东南偏东 Maleyevsk Kazakhstan",
+        "time": "2026-12-27 13:59",
+        "depth_km": 29.8,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "47公里 NNE Chamba 印度",
+        "time": "2026-12-27 12:29",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5,
+        "place": "Reykjanes Ridge",
+        "time": "2026-12-27 11:47",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.7,
+        "place": "Reykjanes Ridge",
+        "time": "2026-12-27 11:27",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5,
+        "place": "South Sandwich Islands 区域",
+        "time": "2026-12-27 08:41",
+        "depth_km": 149.9,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "235公里 WSW Tual 印度尼西亚",
+        "time": "2026-12-27 04:49",
+        "depth_km": 118.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
         "tsunami": 0
       }
     ],
     "gdacs": [
+      {
+        "title": "绿色（低） 地震 (震级5.8级, 深度:10公里) 巴布亚新几内亚 27/12/2026 21:43 , Few people affected 烈度≥III级.",
+        "description": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI>=III. The earthquake had Magnitude 5.8M, Depth:10km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+        "pubDate": "2026-12-27 22:04"
+      },
+      {
+        "title": "绿色（低） 地震 (震级5.8级, 深度:10公里) Bismarck Sea 27/12/2026 21:29 , 未知.",
+        "description": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676",
+        "pubDate": "2026-12-27 21:48"
+      },
       {
         "title": "绿色（低） 地震 (震级5.5级, 深度:639.433公里) 印度尼西亚 26/12/2026 21:08 , Few people affected 100km.",
         "description": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
@@ -98,10 +158,28 @@
         "pubDate": "2026-12-26 09:18"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 26/12/2026, a forest fire started in Australia,  until 27/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762",
+        "pubDate": "2026-12-27 16:00"
+      },
+      {
         "title": "绿色（低） 地震 (震级5.5级, 深度:35公里) 印度尼西亚 25/12/2026 21:52 , 260千 MMI IV.",
         "description": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
         "pubDate": "2026-12-25 22:06"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 25/12/2026, a forest fire started in Australia,  until 27/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763",
+        "pubDate": "2026-12-28 00:00"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
+        "pubDate": "2026-12-26 16:00"
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
@@ -111,9 +189,9 @@
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
-        "pubDate": "2026-12-26 16:00"
+        "description": "On 23/12/2026, a forest fire started in Australia,  until 26/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
+        "pubDate": "2026-12-26 08:00"
       },
       {
         "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
@@ -122,16 +200,16 @@
         "pubDate": "2026-12-26 16:00"
       },
       {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 23/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752",
-        "pubDate": "2026-12-26 08:00"
-      },
-      {
         "title": "绿色（低） 森林火灾 警报 Central African Republic",
         "description": "On 23/12/2026, a forest fire started in Central African Republic,  until 26/12/2026.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034757",
         "pubDate": "2026-12-27 00:01"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
+        "description": "On 23/12/2026, a forest fire started in South Sudan, Central African Republic,  until 27/12/2026.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034764",
+        "pubDate": "2026-12-27 16:01"
       },
       {
         "title": "绿色（低） 森林火灾 警报 巴西",
@@ -144,36 +222,6 @@
         "description": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
         "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
         "pubDate": "2026-12-22 08:20"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 22/12/2026, a forest fire started in South Sudan,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034738",
-        "pubDate": "2026-12-25 00:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 22/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034760",
-        "pubDate": "2026-12-27 00:01"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 22/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034753",
-        "pubDate": "2026-12-26 08:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 22/12/2026, a forest fire started in Central African Republic,  until 26/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
-        "pubDate": "2026-12-25 20:00"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 阿根廷",
-        "description": "On 22/12/2026, a forest fire started in Argentina,  until 23/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
-        "pubDate": "2026-12-23 00:00"
       }
     ],
     "typhoon": [],
@@ -186,31 +234,55 @@
       {
         "pair": "美元/人民币",
         "rate": 6.69,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "pair": "欧元/美元",
-        "rate": 1.0707,
-        "date": "2026-12-27"
+        "rate": 1.0695,
+        "date": "2026-12-28"
       },
       {
         "pair": "美元/日元",
         "rate": 161.92,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.1627,
-        "date": "2026-12-27"
+        "rate": 7.1551,
+        "date": "2026-12-28"
       },
       {
         "pair": "英镑/美元",
         "rate": 1.2788,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "bond_yields": [],
     "semiconductor_news": [
+      {
+        "source": "EET Asia",
+        "title": "Foundry 2.0 Revenue Reaches $109B in 3Q 2026",
+        "link": "https://www.eetasia.com/foundry-2-0-revenue-reaches-109b-in-3q-2026/",
+        "pubDate": "Mon, 28 Dec 2026 02:40:27 +0000"
+      },
+      {
+        "source": "EET Asia",
+        "title": "Infineon Expands Post-quantum Security Portfolio as Cybersecurity Demands Accelerate",
+        "link": "https://www.eetasia.com/infineon-expands-post-quantum-security-portfolio-as-cybersecurity-demands-accelerate/",
+        "pubDate": "Mon, 28 Dec 2026 02:27:24 +0000"
+      },
+      {
+        "source": "EET Asia",
+        "title": "Quantum Computing Market Gains Momentum as Commercial Applications Move Closer",
+        "link": "https://www.eetasia.com/quantum-computing-market-gains-momentum-as-commercial-applications-move-closer/",
+        "pubDate": "Mon, 28 Dec 2026 01:38:45 +0000"
+      },
+      {
+        "source": "EET Asia",
+        "title": "Airfide, GCT to Develop 5G Edge-AI Sensing Platform for Wireless Gateways",
+        "link": "https://www.eetasia.com/airfide-gct-to-develop-5g-edge-ai-sensing-platform-for-wireless-gateways/",
+        "pubDate": "Sun, 27 Dec 2026 23:54:25 +0000"
+      },
       {
         "source": "EET Asia",
         "title": "FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing",
@@ -218,28 +290,16 @@
         "pubDate": "Thu, 24 Dec 2026 23:21:02 +0000"
       },
       {
-        "source": "EET Asia",
-        "title": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices",
-        "link": "https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/",
-        "pubDate": "Thu, 24 Dec 2026 04:10:21 +0000"
+        "source": "SemiWiki",
+        "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
+        "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
+        "pubDate": "Sun, 27 Dec 2026 18:00:21 +0000"
       },
       {
-        "source": "EET Asia",
-        "title": "Portwell WADE-807A Mini-ITX Motherboard Powered by Intel Core Ultra Series 3 Processors",
-        "link": "https://www.eetasia.com/portwell-wade-807a-mini-itx-motherboard-powered-by-intel-core-ultra-series-3-processors/",
-        "pubDate": "Thu, 24 Dec 2026 03:37:19 +0000"
-      },
-      {
-        "source": "EET Asia",
-        "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
-        "link": "https://www.eetasia.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
-        "pubDate": "Thu, 24 Dec 2026 02:57:51 +0000"
-      },
-      {
-        "source": "EET Asia",
-        "title": "Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus",
-        "link": "https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/",
-        "pubDate": "Thu, 24 Dec 2026 02:06:48 +0000"
+        "source": "SemiWiki",
+        "title": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads",
+        "link": "https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/",
+        "pubDate": "Sun, 27 Dec 2026 14:00:15 +0000"
       },
       {
         "source": "SemiWiki",
@@ -258,18 +318,6 @@
         "title": "CTO Interview with Graeme Hickey of PQShield",
         "link": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
         "pubDate": "Thu, 24 Dec 2026 18:00:44 +0000"
-      },
-      {
-        "source": "SemiWiki",
-        "title": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
-        "link": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/",
-        "pubDate": "Thu, 24 Dec 2026 16:00:38 +0000"
-      },
-      {
-        "source": "SemiWiki",
-        "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
-        "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
-        "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000"
       }
     ],
     "china_policy": [
@@ -278,6 +326,42 @@
       }
     ],
     "competitor_news": [
+      {
+        "keyword": "德州仪器(TI)",
+        "title": "7 innovations that could shape the future of computing - World Economic Forum",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejFYaWhxSGxMakZ2ME1RM2tfZGFna2RrM3AyTmpRWnpheHU2ZDJGbVhodW5IdUpVTjBGT21PamdCT2laQ1VybHJQSUVFQkZBUS1sN0xON2ExLWtQUVpyaVFjeUl6dkliQlFvRGhlT3B1V19Zcm1OSHhCSTF3Y25xMzMzbGJnaG9pSUc4aWVjUk9qUnNOek1kNFRWZmd5dmU4Qkw5dXU5ck5HSVk?oc=5",
+        "pubDate": "2026-09-21 07:00"
+      },
+      {
+        "keyword": "德州仪器(TI)",
+        "title": "半导体巨头布局后量子密码：德州仪器与SealSQ签署系列协议 采购并开发相关产品 - 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjQxTnVJd1B5Q1BVY3pWLVBOeWVieFBtdV9BVHprYnJuNmtOUGNpUUp2ZDlONGVzR1pTVmh2ZzlVcDhSSUpfVzNJSW9USnJrSGlEdmRlcWpTMWhxeHJMQ3dBMXhKdGZnN2Y3SDM3SDBNMXB2WGgzZjF1bmdVbV9yU0VjV3JyWnI1aV8zU2ZhcGszMHJOSXZrX1JETi1pZTJtS1pnUzN4YTdXeUhqVFBtUTFvcXNCTVJTNFhr?oc=5",
+        "pubDate": "2026-12-09 08:00"
+      },
+      {
+        "keyword": "德州仪器(TI)",
+        "title": "AI半导体仍在上涨，为何基金开始抛售设备股？ - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJMYzhiQWFPYkEtaUtJT2pRRmFUNjZDUGkyZTAyT1lIdlFkMlVmaXRlajJfNTRwSnZESFl5M3ZaUl9FbkJNVjRqbS1qNmFzLXRxVXgxd0EtaWUycDVxWXNUTl93QVNkdWhUUWRpeTZ2OHZ2T01pSDhWeTFqaUg1dEd1T3hrTmJoTEpGYzZRZEhfaVhwdHJaTng4TlJmNEU1MXBubnN3MA?oc=5",
+        "pubDate": "2026-07-14 07:00"
+      },
+      {
+        "keyword": "恩智浦(NXP)",
+        "title": "恩智浦为VSMC贷款义务提供最高$4.8亿的担保 - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWlpVXFsTkpzRXRFNW5pampJRncxampoT1pPZlRMZU9lSFgwb1ZramNabkRKdnVPMWdBUU1Va3hTdTdlRFU5eWJ5VmxZQ0tBMnV2a2tHWnVKRVBhbE52d1FvUng1cEhpUkxXSDJ1WFc2aG5ycmhvRE1CQ3dLekZZbUNaUmF4Rk9mcmx3c0dMam9DTjdta21WdUdqaUlGNk9Fanp1SElCcUl2Y0x0VWc?oc=5",
+        "pubDate": "2026-12-11 11:52"
+      },
+      {
+        "keyword": "恩智浦(NXP)",
+        "title": "Roth Capital将恩智浦的初始评级定为买入，目标价为$300 - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2J6RlZOSkxjUExlYm5DZ0VrSHZHTC1VbUV4X201YkhCcllpTVFtSnpfWVdEeUxoTDRRYXI1VTl6d3N1VWlvOGR2OHluRFJhV0lPTUJxZWFsZF9EWW1pMVlzTVQtQlBudUZCSl9IczdUYVN1ZXpiRXBzTmZ5Nk41T25qUl8tY2xsclhSYmNzSk5YVTk1Tnd2VGI0N2FuRHNrRUhoODdJRmFtcUo1RUo1b3NB?oc=5",
+        "pubDate": "2026-12-17 08:00"
+      },
+      {
+        "keyword": "恩智浦(NXP)",
+        "title": "VSMC斥资78亿美元在新加坡开设晶圆厂，押注“实体人工智能”需求 - The Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGNxSVdaNWdERGJzN2ZIUXIwalhtUjNrM3I1cWNvNzNfNnVDQWpNRVJRQWVKcHpkUmdqQXM4SUQxZkQ3aEI4N0Z6dDZ6b3pZQ2Z4X0pXRUxHSy1heWc1b0dTZGVpUFU0aWUxVi1QVEZISkRGdXNOTDlSUFY3OFluZVlvR21jYUxCS2lYbXhfRzNvNXE5SEh2SXVDNlprR0ZsMDRpTWJkN2RpNGZRRHcyY2pQVThRT0RIVkE?oc=5",
+        "pubDate": "2026-09-28 07:00"
+      },
       {
         "keyword": "英飞凌",
         "title": "英飞凌和日亚化学联合开发µPLS技术 应用于雷克萨斯ES ADB前大灯中 - 盖世汽车社区",
@@ -322,15 +406,15 @@
       },
       {
         "keyword": "亚德诺(ADI)",
-        "title": "亚德诺半导体完成对Alif Semiconductor的收购 - 产业在线",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVS1rR191cFNkZmotMXI5Zm15Q1pXUjVkV3R1YjIxYkdoYVlPVV9ERUYxeloxeEpTblB6ODhONEkxa2JGdU14bzRWNkt4RUdLZkJZdFpfa0Z3azVUcnFQUjFkN2pmaHhx?oc=5",
-        "pubDate": "2026-11-05 08:00"
-      },
-      {
-        "keyword": "亚德诺(ADI)",
         "title": "Analog Devices完成对Alif Semiconductor 的收购 - 美通社",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WVDdEcWFDWDJBYUNiQ3lFNWlKOWJtNFQtLVVEaS1NOW0tVXVLUi1qalk1X01OZEp2Wk8wMVdnX2k0M1hKZXpQaTJmaThVd01ZeXRvUUg5UQ?oc=5",
         "pubDate": "2026-11-04 08:00"
+      },
+      {
+        "keyword": "亚德诺(ADI)",
+        "title": "ADI官宣，收购Alif Semiconductor - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsLTdZa1ZqSEpmN2V1ZzNtdFVKd01CS1ZCSmdiUi1MTWU3V0ZOUHlwV1luM2xJY0NYZ1VCeWJRNl9ZRHJMeW8tVnpIN2hKLXN5NVNtOHFR?oc=5",
+        "pubDate": "2026-09-10 07:00"
       },
       {
         "keyword": "瑞萨",
