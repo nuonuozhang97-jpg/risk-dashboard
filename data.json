@@ -1,38 +1,102 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T05:08:23.167472+00:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T04:40:35.242358+00:00",
   "categories": {
     "earthquake": [
       {
-        "magnitude": 4.8,
-        "place": "92公里 南东南 Lakatoro Vanuatu",
-        "time": "2026-12-31 22:47",
-        "depth_km": 72.8,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+        "magnitude": 4.9,
+        "place": "19公里 NNE Nanxi 中国",
+        "time": "2027-01-01 23:45",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
         "tsunami": 0
       },
       {
-        "magnitude": 4.7,
-        "place": "73公里 西南 Lixoúri Greece",
-        "time": "2026-12-31 13:02",
+        "magnitude": 5.4,
+        "place": "80公里 西北偏西 Kirakira Solomon Islands",
+        "time": "2027-01-01 22:43",
+        "depth_km": 48.9,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.9,
+        "place": "202公里 西北 Oula Xiuma 中国",
+        "time": "2027-01-01 21:47",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "8公里 南东南 Piedecuesta Colombia",
+        "time": "2027-01-01 21:16",
+        "depth_km": 142.3,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5.2,
+        "place": "117公里 南东南 Pangai 汤加",
+        "time": "2027-01-01 20:35",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "9公里 北 Coihueco 智利",
+        "time": "2027-01-01 19:55",
+        "depth_km": 82.2,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "92公里 东南 Vilyuchinsk 俄罗斯",
+        "time": "2027-01-01 19:43",
+        "depth_km": 74.5,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "south the 斐济",
+        "time": "2027-01-01 17:39",
+        "depth_km": 543.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.6,
+        "place": "257公里 西北偏西 Houma 汤加",
+        "time": "2027-01-01 08:21",
+        "depth_km": 483.2,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 4.5,
+        "place": "297公里 东南偏东 Katobu 印度尼西亚",
+        "time": "2027-01-01 07:57",
+        "depth_km": 9.7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+        "tsunami": 0
+      },
+      {
+        "magnitude": 5,
+        "place": "southeast the Loyalty Islands",
+        "time": "2027-01-01 06:54",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
         "tsunami": 0
       },
       {
         "magnitude": 5.1,
-        "place": "248公里 东南偏东 Biak 印度尼西亚",
-        "time": "2026-12-31 11:37",
-        "depth_km": 25.6,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
-        "tsunami": 0
-      },
-      {
-        "magnitude": 4.7,
-        "place": "23公里 东南偏东 Flor de Cacao 墨西哥",
-        "time": "2026-12-31 06:44",
+        "place": "Macquarie Island 区域",
+        "time": "2027-01-01 06:44",
         "depth_km": 10,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
         "tsunami": 0
       }
     ],
@@ -44,88 +108,88 @@
         "pubDate": "2026-12-31 02:32"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 31/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034828",
+        "pubDate": "2027-01-02 00:04"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 31/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034835",
+        "pubDate": "2027-01-01 20:02"
+      },
+      {
         "title": "绿色（低） 地震 (震级6级, 深度:186.875公里) 阿根廷 30/12/2026 13:08 , Few people affected MMI IV.",
         "description": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181",
         "pubDate": "2026-12-30 13:27"
       },
       {
-        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
-        "description": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817",
-        "pubDate": "2026-12-31 17:01"
+        "title": "绿色（低） 森林火灾 警报 Central African Republic, Sudan",
+        "description": "On 30/12/2026, a forest fire started in Central African Republic, Sudan,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836",
+        "pubDate": "2027-01-02 00:04"
       },
       {
         "title": "绿色（低） 森林火灾 警报 Nigeria",
-        "description": "On 30/12/2026, a forest fire started in Nigeria,  until 31/12/2026.",
+        "description": "On 30/12/2026, a forest fire started in Nigeria,  until 01/01/2027.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
         "pubDate": "2026-12-31 17:02"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
+        "description": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817",
+        "pubDate": "2026-12-31 17:01"
+      },
+      {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 29/12/2026, a forest fire started in Australia,  until 31/12/2026.",
+        "description": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813",
         "pubDate": "2026-12-31 08:03"
       },
       {
+        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
+        "description": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034829",
+        "pubDate": "2027-01-02 00:05"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 South Sudan, Central African Republic",
+        "description": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034837",
+        "pubDate": "2027-01-02 00:05"
+      },
+      {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 29/12/2026, a forest fire started in Australia,  until 31/12/2026.",
+        "description": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034838",
+        "pubDate": "2027-01-01 20:04"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 Central African Republic",
+        "description": "On 29/12/2026, a forest fire started in Central African Republic,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
+        "pubDate": "2027-01-02 00:04"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034827",
+        "pubDate": "2027-01-01 08:03"
+      },
+      {
+        "title": "绿色（低） 森林火灾 警报 澳大利亚",
+        "description": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796",
         "pubDate": "2026-12-31 04:03"
       },
       {
         "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 29/12/2026, a forest fire started in Australia,  until 31/12/2026.",
+        "description": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
         "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804",
         "pubDate": "2026-12-31 04:03"
-      },
-      {
-        "title": "绿色（低） 地震 (震级5.6级, 深度:618.708公里) 斐济 28/12/2026 07:08 , 2千 100km.",
-        "description": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
-        "pubDate": "2026-12-28 07:25"
-      },
-      {
-        "title": "绿色（低） 洪水 警报 Seychelles",
-        "description": "On 28/12/2026, a flood started in Seychelles, lasting until 30/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341",
-        "pubDate": "2026-12-30 07:39"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 Central African Republic",
-        "description": "On 28/12/2026, a forest fire started in Central African Republic,  until 30/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034798",
-        "pubDate": "2026-12-30 16:03"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 28/12/2026, a forest fire started in Australia,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034815",
-        "pubDate": "2026-12-31 17:03"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 阿根廷",
-        "description": "On 28/12/2026, a forest fire started in Argentina,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810",
-        "pubDate": "2026-12-31 20:03"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 28/12/2026, a forest fire started in South Sudan,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
-        "pubDate": "2026-12-31 04:04"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 澳大利亚",
-        "description": "On 28/12/2026, a forest fire started in Australia,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034821",
-        "pubDate": "2026-12-31 20:03"
-      },
-      {
-        "title": "绿色（低） 森林火灾 警报 South Sudan",
-        "description": "On 28/12/2026, a forest fire started in South Sudan,  until 31/12/2026.",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034822",
-        "pubDate": "2027-01-01 00:05"
       }
     ],
     "typhoon": [],
@@ -138,27 +202,27 @@
       {
         "pair": "美元/人民币",
         "rate": 6.68,
-        "date": "2027-01-01"
+        "date": "2027-01-02"
       },
       {
         "pair": "欧元/美元",
-        "rate": 1.0571,
-        "date": "2027-01-01"
+        "rate": 1.056,
+        "date": "2027-01-02"
       },
       {
         "pair": "美元/日元",
-        "rate": 162.74,
-        "date": "2027-01-01"
+        "rate": 162.81,
+        "date": "2027-01-02"
       },
       {
         "pair": "欧元/人民币",
-        "rate": 7.0613,
-        "date": "2027-01-01"
+        "rate": 7.0539,
+        "date": "2027-01-02"
       },
       {
         "pair": "英镑/美元",
         "rate": 1.269,
-        "date": "2027-01-01"
+        "date": "2027-01-02"
       }
     ],
     "bond_yields": [],
@@ -195,6 +259,12 @@
       },
       {
         "source": "SemiWiki",
+        "title": "Beyond Moore’s Law: Mapping the Next Five Years of Chips and TSMC’s Strategic Dominance",
+        "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/378103-beyond-moores-law-mapping-the-next-five-years-of-chips-and-tsmcs-strategic-dominance/",
+        "pubDate": "Fri, 01 Jan 2027 14:00:28 +0000"
+      },
+      {
+        "source": "SemiWiki",
         "title": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology",
         "link": "https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/",
         "pubDate": "Thu, 31 Dec 2026 18:00:24 +0000"
@@ -216,12 +286,6 @@
         "title": "Can a Supercomputer in a Package Be Secure by Design?",
         "link": "https://semiwiki.com/3dic/377920-can-a-supercomputer-in-a-package-be-secure-by-design/",
         "pubDate": "Wed, 30 Dec 2026 16:00:47 +0000"
-      },
-      {
-        "source": "SemiWiki",
-        "title": "Retrospective and a Farewell. Innovation in Verification",
-        "link": "https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/",
-        "pubDate": "Wed, 30 Dec 2026 14:00:39 +0000"
       }
     ],
     "china_policy": [
@@ -229,133 +293,6 @@
         "error": "工信部RSS暂不可用"
       }
     ],
-    "competitor_news": [
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "U.S. Semiconductors and Semiconductor Equipment: 2027 Outlook and Review of Export Control Updates - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUG9Od3Vmd0w5T0xlWGNhM3RaSlBxMGRld0tjMVhlN1RidWZ2aHQwdEp4dFlDOVFRVUVDeVI1Z3BSOTRVUnRHd2lDdzAzbVBSN1FGWVJVLURBQXp6Tl9VZE1hT0xuVnYtdGlpM0FMNUJNa2xfek5ObzFjMlFyZXd6eWZyTzZ4ekVmd2xrTUtmMHp0VXdJbzA2TFY3YURYME1rX09nN0RLYXFEaFp1R2loTTJLMGJkQQ?oc=5",
-        "pubDate": "2026-12-27 22:25"
-      },
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "AI半导体仍在上涨，为何基金开始抛售设备股？ - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJMYzhiQWFPYkEtaUtJT2pRRmFUNjZDUGkyZTAyT1lIdlFkMlVmaXRlajJfNTRwSnZESFl5M3ZaUl9FbkJNVjRqbS1qNmFzLXRxVXgxd0EtaWUycDVxWXNUTl93QVNkdWhUUWRpeTZ2OHZ2T01pSDhWeTFqaUg1dEd1T3hrTmJoTEpGYzZRZEhfaVhwdHJaTng4TlJmNEU1MXBubnN3MA?oc=5",
-        "pubDate": "2026-07-14 07:00"
-      },
-      {
-        "keyword": "德州仪器(TI)",
-        "title": "Global ‘Foundry 2.0’ Market Climb to a Record $320 Billion in Revenues in 2025, driven by AI boom - Counterpoint Research",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWM4eUFMQVl3VVVNYlc2YXByS055NDZjY1gzRTZFMGdwZ0ZKVGFvSWwzcnRFRU5NVGN6Yy1BWlFFX2F2cDlOWmNpblM3ajR5bGNQbG8tMUlvSkJlSHd3LU5VVVJxQjNONndjRFNQd3R1Nzc3a3JURER4NDl5THNrbDI4X3JhMTY1aXJCMjFtR3VYcDc2bldSMGlwNU5IOUo1NmRieEZ2Um5lSUt6bXA0X2ZBQkNRRzc5YVZfcA?oc=5",
-        "pubDate": "2026-03-29 07:00"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "NXP Semiconductors Tokenized Stock (Backpack Securities)：融资、投资方、团队及关键事件 - CryptoRank",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFZKendGRHVQbkdFVEVGR3l6T2RpUzNtMENyOTBBUHFDLVM3czBFSnJvbzRTMXY1c0FqZFVIVURtUnBrd09CUENzd2pzYldweVhRWkMwQ3hhMzdjWG1HY2RVR2VVek1jLS01c2ZlN21yTzF0MEFQdWRia2xVaE14Z3ZCa3ZiUkZCR3UyMGVB?oc=5",
-        "pubDate": "2026-12-31 02:06"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "恩智浦CEO：台湾是实体AI生态系发展核心- 中国评论新闻 - 中國評論新聞",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zTmo5aFh2QlRjX1gxZDhnMmd6V3JkRVN5SjBQYXN1cW12ekVBc2NRc212TWV4UWdYd1FlcXNsTVB6Q09ackpxMkFycTEzZm9PNE91aVZ6NUhlMGZOTmg3Rw?oc=5",
-        "pubDate": "2026-06-03 07:00"
-      },
-      {
-        "keyword": "恩智浦(NXP)",
-        "title": "VSMC斥资78亿美元在新加坡开设晶圆厂，押注“实体人工智能”需求 - The Business Times",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGNxSVdaNWdERGJzN2ZIUXIwalhtUjNrM3I1cWNvNzNfNnVDQWpNRVJRQWVKcHpkUmdqQXM4SUQxZkQ3aEI4N0Z6dDZ6b3pZQ2Z4X0pXRUxHSy1heWc1b0dTZGVpUFU0aWUxVi1QVEZISkRGdXNOTDlSUFY3OFluZVlvR21jYUxCS2lYbXhfRzNvNXE5SEh2SXVDNlprR0ZsMDRpTWJkN2RpNGZRRHcyY2pQVThRT0RIVkE?oc=5",
-        "pubDate": "2026-09-28 07:00"
-      },
-      {
-        "keyword": "英飞凌",
-        "title": "联博集团维持INFINEON TECHNOLOGIES AG(IFNNF.US)买入评级，上调目标价至89.11美元 - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNHVMa3BjRkhEYmVTcnZnd2dKN0R1bGM5SUZOdlJyTk8xT1BsdnkyS3RKd0Nmbjg2bWpYck9JZUpta0pSZXdpZzBaOTFveTkteGxjbHdkR1dLdFc0WVNhM0ZBMGRnQklreE0zb3pKTldDcmpkenRwUWhuMU4zWl9lWF9JRVZKTFN2bTlCbzdNal9IZFQ2SlU4bEVIWm90SVdzYVM1YklWeDVtVDZxSk5WaGk1UUtPUQ?oc=5",
-        "pubDate": "2026-12-08 19:17"
-      },
-      {
-        "keyword": "英飞凌",
-        "title": "英飞凌推出新一代中压氮化镓产品系列CoolGaN 100V G5 晶体管 - 新浪财经",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SNFVXZkRnVGU0bDg5ZG9nZlFnUV9lY0RjckhCbm0tdU5TR1lLdG51QWFUM1RfSHFJUmpHQ3lsV1AxRVUwT0hhSVBNYXRWYThwTjlUaDhLZUh6NkxNbnZaNWtWRzJMTmdwQVM5SnlwdnUwWE5aa3h4Ty1pSHhOUTA?oc=5",
-        "pubDate": "2026-12-17 14:47"
-      },
-      {
-        "keyword": "英飞凌",
-        "title": "英飞凌为奥地利氮化镓功率半导体制造工厂拨款10亿欧元 - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGVyQ0cyNVh0YjVFOXllNXpoNDFUeERrTlhBaGh1dkRxV3FjRGhHZlhTWDFQU1B3VngtcnlHU0NBTGVOWHZFZDlKclRWRHcySjB0QnVkRUV5alhkVE9aUlZ2enIzSHI3V0NQWWJFOTU3b0d3aVFnbGZxX1RrTmtWbnNLMVJnOXRoU1gta2xPT2xXb2M3Nnd2WmhQTF8xSHc4WXg4aWpVa01RRHF4MExlVDE5bE1kNERCaXFEa05kRG1pck8zVFBsLVljVG1fdw?oc=5",
-        "pubDate": "2026-10-27 07:00"
-      },
-      {
-        "keyword": "意法半导体(ST)",
-        "title": "AlphaValue/Baader Europe将意法半导体评级上调至买入 - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdV9wUTRtckVFaC1haVdsUGdaSjZhNURUX3Q2YWd5ZnAxZUEwSTRFNHhJLTA2WVppR1JFNmdQOVpTMVg2ZlFvN1dYdThNcmNHbzY1N29HSHFMTWJ6aUN6ekpodWRzSDNDSHl3dlZVLXAzUmRIM2EwYWxvdDkyNWJhZzc2MHU5X1FCRS0xUDJxWHBlOGk3a0VZdUU2eU9ONEZ4aXMxaE9RQzVpMWhR?oc=5",
-        "pubDate": "2026-10-14 07:00"
-      },
-      {
-        "keyword": "意法半导体(ST)",
-        "title": "MSI MAG A1000GLS PCIE5 ATX v3.1 电源评测 - Hardware Busters",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW0tZHFXVWlpX3NwVHVjd3RGdGcwTnowc1o2SURsQTFpSHJQNG15TXQ5TGVubUlFbUk4YmtOYWF5WnJGam40RHUybHY5eHVFVnNpc2NnZE9IamVROGFrbHBVdTBxUjVPTjVhTzZKZkdCUzd1SUR0UkU4TmhOekhPaw?oc=5",
-        "pubDate": "2026-12-07 08:00"
-      },
-      {
-        "keyword": "意法半导体(ST)",
-        "title": "China's Geely Inks Multi-Year EV Chips Deal With STMicroelectronics - 一财全球Yicai Global",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJJOFhuTDE5dnFfWHVHanNDY0xHQkV6b2JQTV9vS1VMOG1xckE1dUFZMU5mMWFQcDhSY3BiQ3dKUVJ0X1Nlb1NGQ01mbFJKNVpzVE5lR1ZyWG9LdkFZYTk2TjhUVEFKQ1dicGxNQjAyaV9ObmpLVXlDSWxLbEIxRldzTkpZcjFSWW1YM2ppMWFmQjN3MDFyV3ppZEZUT0NkRFNxLWUzbWkyd0NzSmI5TQ?oc=5",
-        "pubDate": "2024-06-04 07:00"
-      },
-      {
-        "keyword": "亚德诺(ADI)",
-        "title": "Analog Devices拟斥资13.5亿美元收购Alif Semiconductor - cnBeta.COM",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90eGFoYXRfRHNhQjJTUkV0OE1adkdtb1ZyWHRKcHBvN0VCRUZXUzlpbEk4MHZwdjJidE01X2t0VFEzMTNoc2hHRWIzd3FnYVpJdldSbGpOSQ?oc=5",
-        "pubDate": "2026-09-09 07:00"
-      },
-      {
-        "keyword": "亚德诺(ADI)",
-        "title": "ADI官宣，收购Alif Semiconductor - 搜狐网",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsLTdZa1ZqSEpmN2V1ZzNtdFVKd01CS1ZCSmdiUi1MTWU3V0ZOUHlwV1luM2xJY0NYZ1VCeWJRNl9ZRHJMeW8tVnpIN2hKLXN5NVNtOHFR?oc=5",
-        "pubDate": "2026-09-10 07:00"
-      },
-      {
-        "keyword": "亚德诺(ADI)",
-        "title": "Analog Devices完成对Alif Semiconductor 的收购 - 美通社",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WVDdEcWFDWDJBYUNiQ3lFNWlKOWJtNFQtLVVEaS1NOW0tVXVLUi1qalk1X01OZEp2Wk8wMVdnX2k0M1hKZXpQaTJmaThVd01ZeXRvUUg5UQ?oc=5",
-        "pubDate": "2026-11-04 08:00"
-      },
-      {
-        "keyword": "瑞萨",
-        "title": "2026-2034 年全球自动电压调节器市场规模、增长分析及预测 - Verified Market Reports",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdV9lenZmeE5JNjBvVjk4cWVvM01RYjIxS2F4akNCS1FyTWd0VTk3cUo5UXFTSzREWHB4V09EdUhWczRtLVFuajA5bHhDWHFFNi1SR0JGbHBHM3ZwMXBsWUgyanJ3cDUtZmxXcnVWZC1CQV9SakR3SUdrREpNQlZXMW5ELWZDeGtMdU5qQw?oc=5",
-        "pubDate": "2026-12-19 07:13"
-      },
-      {
-        "keyword": "瑞萨",
-        "title": "功率半导体涨价潮延续，瑞萨电子新一轮调价明年起生效 - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUx2czV5NVNVOTVRSWlDbFVYdE9Mam1JS0VxVmw3Tl83eE9DZXZCdnlCWVBTQ2tkUHZkdjBhTWtHV18zdFdPenR0ZTVYTTh5UTlqc0hfR0ZmeGtZcU9hZGtrWkdHOVdBTExaS24tWjY2SFpBdDF5Z3N3dWJvNzlWTGhuLTItbVpNb196bzY4SU5Ld1A2R1h4QmMtU0lBSEU3ckxNaUx1OUdQM0dEVzhqTkh3?oc=5",
-        "pubDate": "2026-09-10 01:56"
-      },
-      {
-        "keyword": "瑞萨",
-        "title": "瑞萨以 22.5 亿美元收购美国芯片软件开发商 Aras - news.lavx.hu",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb25meW9XckhOQXBrbm51NllfcDRWM1pUOG9EdHZ0TTk4Y0dtTDZDeGp4QXBxOGhlc3hVVWJueHlxX0ZfemN6UTN1QUpIUG5TdVBTRUg3UFJrNFJsOEJZWjJBWnRRQ3g0ZnJCYXBnX25JTVFpUkhyQmtST01GOGVZOVpDdVVnQ1FOTWJiNTBtdV84alQ2cHZCT0ZROU14aFphcWplZ0tWOGxwS2QyY2FaU1I3SHI1dXNO?oc=5",
-        "pubDate": "2026-12-20 08:00"
-      },
-      {
-        "keyword": "微芯科技(Microchip)",
-        "title": "Microchip Technology 将出席瑞银2026年第30届全球科技与人工智能大会 - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2Zmb0VGRmY4SWhMWUFKTmJxd2FRS2dvR0ZGZS13RGItZWo3Zm1zbGRpX3hidmFIbWJmMlpZTnZGbW01M1IyMFYyQThNYzFSeThFLU5ZN1o3WHBBUThaUGdMNVFlemxVa1dnX2VQRThnMmIxSnJfeWNjSFlBTUVORXk4d2JZbDdYSTJvdzVyMkxubUJvV1FjaDZHV2hDYlVCWHFYcFNac05vd3N5VHJZ?oc=5",
-        "pubDate": "2026-11-30 08:00"
-      },
-      {
-        "keyword": "微芯科技(Microchip)",
-        "title": "纳微半导体与微芯科技合作推出面向 AI 数据中心的 800V 参考设计 - 新浪财经",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vTHg2d2Q3VmZwMi1Da0pnYXl4aEVQMnlob3BEMVpOQl9rUFhBRnhTVXh5bVlqeXpSa3JQSVJFYnBOZTVDZTVVbWpaWHZZTlhJRWtoWmZIX2lvVGZ5eWcyQWhpZ3ZiaEJDMENVeHVVaXczTlc5MHhULThob0VheVk?oc=5",
-        "pubDate": "2026-10-07 07:00"
-      },
-      {
-        "keyword": "微芯科技(Microchip)",
-        "title": "Press Release: Microchip Technology Announces Quarterly Cash Dividend on Common Stock of 45.5 Cents Per Share - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlJIQnJHQmJJWksyOVJLZWtseUtvUmFyVmpOZFhiazJDZEphbGNNeS1aaGdaYWNBa29xWjNYSnhQdkhtZ0VydFlFVmtxVkxjTThGdXV2UXRfYXgxWjQ1S29zZFE4bkd5WUd2X2pLNnN2MVdmUjMwRzltZGxFZ3hpNXdmWUUyMDdDR2RDZUE0azMyRHpudHlqLWh3Qjl6c2tKT0o3dVpqZjlWTy1Od0hZV0ZJbXJIRHc?oc=5",
-        "pubDate": "2026-05-07 07:00"
-      }
-    ]
+    "competitor_news": []
   }
 }
